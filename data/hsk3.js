@@ -47,7 +47,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-002-p1",
         "hanzi": "个子矮",
-        "pinyin": "gè zǐ ǎi",
+        "pinyin": "gè zi ǎi",
         "meaning": "키가 작다",
         "audio": ""
       },
@@ -79,21 +79,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0003-p1",
         "hanzi": "我的爱人",
-        "pinyin": "wǒ de ài rén",
+        "pinyin": "wǒ de ài ren",
         "meaning": "내 배우자",
         "audio": ""
       },
       {
         "id": "hsk3-n0003-p2",
         "hanzi": "和爱人一起",
-        "pinyin": "hé ài rén yī qǐ",
+        "pinyin": "hé ài ren yī qǐ",
         "meaning": "배우자와 함께",
         "audio": ""
       },
       {
         "id": "hsk3-n0003-p3",
         "hanzi": "爱人在上班",
-        "pinyin": "ài rén zài shàng bān",
+        "pinyin": "ài ren zài shàng bān",
         "meaning": "배우자가 근무 중이다",
         "audio": ""
       }
@@ -175,7 +175,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-004-p1",
         "hanzi": "一把椅子",
-        "pinyin": "yī bǎ yǐ zǐ",
+        "pinyin": "yī bǎ yǐ zi",
         "meaning": "의자 하나",
         "audio": ""
       },
@@ -207,14 +207,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-006-p1",
         "hanzi": "搬东西",
-        "pinyin": "bāndōng xī",
+        "pinyin": "bān dōng xi",
         "meaning": "물건을 옮기다",
         "audio": ""
       },
       {
         "id": "hsk3-006-p2",
         "hanzi": "搬桌子",
-        "pinyin": "bānzhuō zǐ",
+        "pinyin": "bān zhuō zi",
         "meaning": "탁자를 옮기다",
         "audio": ""
       },
@@ -477,7 +477,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-012-p3",
         "hanzi": "吃得很饱",
-        "pinyin": "chī dé hěn bǎo",
+        "pinyin": "chī de hěn bǎo",
         "meaning": "배부르게 먹다",
         "audio": ""
       }
@@ -662,14 +662,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-016-p2",
         "hanzi": "比较便宜",
-        "pinyin": "bǐ jiào biàn yí",
+        "pinyin": "bǐ jiào pián yi",
         "meaning": "비교적 싸다",
         "audio": ""
       },
       {
         "id": "hsk3-016-p3",
         "hanzi": "比较喜欢",
-        "pinyin": "bǐ jiào xǐ huān",
+        "pinyin": "bǐ jiào xǐ huan",
         "meaning": "비교적 좋아하다",
         "audio": ""
       }
@@ -815,7 +815,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-023-p1",
         "hanzi": "变漂亮了",
-        "pinyin": "biàn piào liàng le",
+        "pinyin": "biàn piào liang le",
         "meaning": "예뻐졌다",
         "audio": ""
       },
@@ -829,7 +829,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-023-p3",
         "hanzi": "变得更好",
-        "pinyin": "biàn dé gèng hǎo",
+        "pinyin": "biàn de gèng hǎo",
         "meaning": "더 좋아지다",
         "audio": ""
       }
@@ -879,7 +879,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-024-p1",
         "hanzi": "变成大人",
-        "pinyin": "biàn chéng dà rén",
+        "pinyin": "biàn chéng dà ren",
         "meaning": "어른이 되다",
         "audio": ""
       },
@@ -957,7 +957,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-027-p3",
         "hanzi": "表演得很好",
-        "pinyin": "biǎo yǎn dé hěn hǎo",
+        "pinyin": "biǎo yǎn de hěn hǎo",
         "meaning": "공연을 잘하다",
         "audio": ""
       }
@@ -1014,7 +1014,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-029-p2",
         "hanzi": "别人的东西",
-        "pinyin": "bié rén de dōng xī",
+        "pinyin": "bié rén de dōng xi",
         "meaning": "남의 물건",
         "audio": ""
       },
@@ -1199,7 +1199,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-033-p1",
         "hanzi": "不但漂亮",
-        "pinyin": "bù dàn piào liàng",
+        "pinyin": "bù dàn piào liang",
         "meaning": "예쁠 뿐만 아니라",
         "audio": ""
       },
@@ -1487,7 +1487,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0047-p1",
         "hanzi": "地上的草",
-        "pinyin": "de shàng de cǎo",
+        "pinyin": "dì shàng de cǎo",
         "meaning": "땅 위의 풀",
         "audio": ""
       },
@@ -1519,21 +1519,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-041-p1",
         "hanzi": "在草地上",
-        "pinyin": "zài cǎo de shàng",
+        "pinyin": "zài cǎo dì shàng",
         "meaning": "잔디밭에서",
         "audio": ""
       },
       {
         "id": "hsk3-041-p2",
         "hanzi": "绿色的草地",
-        "pinyin": "lǜsè de cǎo de",
+        "pinyin": "lǜsè de cǎo dì",
         "meaning": "푸른 잔디밭",
         "audio": ""
       },
       {
         "id": "hsk3-041-p3",
         "hanzi": "坐在草地上",
-        "pinyin": "zuò zài cǎo de shàng",
+        "pinyin": "zuò zài cǎo dì shàng",
         "meaning": "잔디밭에 앉다",
         "audio": ""
       }
@@ -1629,7 +1629,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-045-p3",
         "hanzi": "差得很远",
-        "pinyin": "chà dé hěn yuǎn",
+        "pinyin": "chà de hěn yuǎn",
         "meaning": "차이가 많이 나다",
         "audio": ""
       }
@@ -1686,7 +1686,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-047-p2",
         "hanzi": "尝尝这个",
-        "pinyin": "cháng cháng zhè gè",
+        "pinyin": "cháng cháng zhè ge",
         "meaning": "이것 좀 맛보다",
         "audio": ""
       },
@@ -2109,7 +2109,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-059-p3",
         "hanzi": "除了这个",
-        "pinyin": "chú le zhè gè",
+        "pinyin": "chú le zhè ge",
         "meaning": "이것 외에",
         "audio": ""
       }
@@ -2173,7 +2173,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-061-p3",
         "hanzi": "春天很暖和",
-        "pinyin": "chūn tiān hěn nuǎn hé",
+        "pinyin": "chūn tiān hěn nuǎn huo",
         "meaning": "봄에는 따뜻하다",
         "audio": ""
       }
@@ -2230,7 +2230,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0070-p2",
         "hanzi": "聪明的孩子",
-        "pinyin": "cōng míng de hái zǐ",
+        "pinyin": "cōng míng de hái zi",
         "meaning": "똑똑한 아이",
         "audio": ""
       },
@@ -2269,7 +2269,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-064-p3",
         "hanzi": "打扫干净",
-        "pinyin": "dǎ sǎogàn jìng",
+        "pinyin": "dǎ sǎo gān jìng",
         "meaning": "깨끗이 청소하다",
         "audio": ""
       }
@@ -2351,21 +2351,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-067-p1",
         "hanzi": "大人和孩子",
-        "pinyin": "dà rén hé hái zǐ",
+        "pinyin": "dà ren hé hái zi",
         "meaning": "어른과 아이",
         "audio": ""
       },
       {
         "id": "hsk3-067-p2",
         "hanzi": "两个大人",
-        "pinyin": "liǎng gè dà rén",
+        "pinyin": "liǎng gè dà ren",
         "meaning": "어른 두 명",
         "audio": ""
       },
       {
         "id": "hsk3-067-p3",
         "hanzi": "大人都知道",
-        "pinyin": "dà rén dōu zhī dào",
+        "pinyin": "dà ren dōu zhī dào",
         "meaning": "어른들은 모두 안다",
         "audio": ""
       }
@@ -2422,7 +2422,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-069-p2",
         "hanzi": "一只大熊猫",
-        "pinyin": "yī zhǐ dà xióng māo",
+        "pinyin": "yī zhī dà xióng māo",
         "meaning": "판다 한 마리",
         "audio": ""
       },
@@ -2486,14 +2486,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-071-p2",
         "hanzi": "带孩子去医院",
-        "pinyin": "dài hái zǐ qù yī yuàn",
+        "pinyin": "dài hái zi qù yī yuàn",
         "meaning": "아이를 병원에 데려가다",
         "audio": ""
       },
       {
         "id": "hsk3-071-p3",
         "hanzi": "记得带伞",
-        "pinyin": "jì dé dài sǎn",
+        "pinyin": "jì de dài sǎn",
         "meaning": "우산 챙기는 것을 기억해",
         "audio": ""
       }
@@ -2518,7 +2518,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-072-p2",
         "hanzi": "担心孩子",
-        "pinyin": "dān xīn hái zǐ",
+        "pinyin": "dān xīn hái zi",
         "meaning": "아이를 걱정하다",
         "audio": ""
       },
@@ -2767,21 +2767,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-078-p1",
         "hanzi": "得去",
-        "pinyin": "dé qù",
+        "pinyin": "děi qù",
         "meaning": "가야 한다",
         "audio": ""
       },
       {
         "id": "hsk3-078-p2",
         "hanzi": "得早点儿走",
-        "pinyin": "dé zǎodiǎnr zǒu",
+        "pinyin": "děi zǎo diǎnr zǒu",
         "meaning": "좀 일찍 가야 한다",
         "audio": ""
       },
       {
         "id": "hsk3-078-p3",
         "hanzi": "我得上班",
-        "pinyin": "wǒ dé shàng bān",
+        "pinyin": "wǒ děi shàng bān",
         "meaning": "나는 출근해야 한다",
         "audio": ""
       }
@@ -2831,21 +2831,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0089-p1",
         "hanzi": "地上",
-        "pinyin": "de shàng",
+        "pinyin": "dì shàng",
         "meaning": "바닥에",
         "audio": ""
       },
       {
         "id": "hsk3-n0089-p2",
         "hanzi": "地下",
-        "pinyin": "de xià",
+        "pinyin": "dì xià",
         "meaning": "지하",
         "audio": ""
       },
       {
         "id": "hsk3-n0089-p3",
         "hanzi": "坐在地上",
-        "pinyin": "zuò zài de shàng",
+        "pinyin": "zuò zài dì shàng",
         "meaning": "바닥에 앉다",
         "audio": ""
       }
@@ -2863,21 +2863,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-081-p1",
         "hanzi": "见面地点",
-        "pinyin": "jiàn miàn de diǎn",
+        "pinyin": "jiàn miàn dì diǎn",
         "meaning": "만날 장소",
         "audio": ""
       },
       {
         "id": "hsk3-081-p2",
         "hanzi": "工作地点",
-        "pinyin": "gōng zuò de diǎn",
+        "pinyin": "gōng zuò dì diǎn",
         "meaning": "근무 장소",
         "audio": ""
       },
       {
         "id": "hsk3-081-p3",
         "hanzi": "选择地点",
-        "pinyin": "xuǎn zéde diǎn",
+        "pinyin": "xuǎn zé dì diǎn",
         "meaning": "장소를 고르다",
         "audio": ""
       }
@@ -2895,21 +2895,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-082-p1",
         "hanzi": "什么地方",
-        "pinyin": "shén me de fāng",
+        "pinyin": "shén me dì fang",
         "meaning": "어떤 곳",
         "audio": ""
       },
       {
         "id": "hsk3-082-p2",
         "hanzi": "这个地方",
-        "pinyin": "zhè gè de fāng",
+        "pinyin": "zhè ge dì fang",
         "meaning": "이곳",
         "audio": ""
       },
       {
         "id": "hsk3-082-p3",
         "hanzi": "好玩的地方",
-        "pinyin": "hǎo wánde de fāng",
+        "pinyin": "hǎo wán de dì fang",
         "meaning": "재미있는 곳",
         "audio": ""
       }
@@ -2927,21 +2927,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-083-p1",
         "hanzi": "看地图",
-        "pinyin": "kàn de tú",
+        "pinyin": "kàn dì tú",
         "meaning": "지도를 보다",
         "audio": ""
       },
       {
         "id": "hsk3-083-p2",
         "hanzi": "一张地图",
-        "pinyin": "yī zhāng de tú",
+        "pinyin": "yī zhāng dì tú",
         "meaning": "지도 한 장",
         "audio": ""
       },
       {
         "id": "hsk3-083-p3",
         "hanzi": "中国地图",
-        "pinyin": "zhōng guó de tú",
+        "pinyin": "zhōng guó dì tú",
         "meaning": "중국 지도",
         "audio": ""
       }
@@ -3055,7 +3055,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-087-p1",
         "hanzi": "丢东西",
-        "pinyin": "diū dōng xī",
+        "pinyin": "diū dōng xi",
         "meaning": "물건을 잃어버리다",
         "audio": ""
       },
@@ -3247,21 +3247,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-090-p1",
         "hanzi": "懂得道理",
-        "pinyin": "dǒng dé dào lǐ",
+        "pinyin": "dǒng de dào lǐ",
         "meaning": "이치를 이해하다",
         "audio": ""
       },
       {
         "id": "hsk3-090-p2",
         "hanzi": "懂得珍惜",
-        "pinyin": "dǒng dé zhēn xī",
+        "pinyin": "dǒng de zhēn xī",
         "meaning": "소중히 여길 줄 알다",
         "audio": ""
       },
       {
         "id": "hsk3-090-p3",
         "hanzi": "懂得怎么做",
-        "pinyin": "dǒng dé zěn me zuò",
+        "pinyin": "dǒng de zěn me zuò",
         "meaning": "어떻게 해야 하는지 알다",
         "audio": ""
       }
@@ -3293,7 +3293,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-091-p3",
         "hanzi": "喜欢动物",
-        "pinyin": "xǐ huān dòng wù",
+        "pinyin": "xǐ huan dòng wù",
         "meaning": "동물을 좋아하다",
         "audio": ""
       }
@@ -3343,7 +3343,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-093-p1",
         "hanzi": "头发很短",
-        "pinyin": "tóu fā hěn duǎn",
+        "pinyin": "tóu fa hěn duǎn",
         "meaning": "머리가 짧다",
         "audio": ""
       },
@@ -3517,7 +3517,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-098-p3",
         "hanzi": "饿得很",
-        "pinyin": "è dé hěn",
+        "pinyin": "è de hěn",
         "meaning": "몹시 배고프다",
         "audio": ""
       }
@@ -3567,21 +3567,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-100-p1",
         "hanzi": "耳朵疼",
-        "pinyin": "ěr duǒ téng",
+        "pinyin": "ěr duo téng",
         "meaning": "귀가 아프다",
         "audio": ""
       },
       {
         "id": "hsk3-100-p2",
         "hanzi": "两只耳朵",
-        "pinyin": "liǎng zhǐ ěr duǒ",
+        "pinyin": "liǎng zhī ěr duo",
         "meaning": "귀 두 개",
         "audio": ""
       },
       {
         "id": "hsk3-100-p3",
         "hanzi": "耳朵里",
-        "pinyin": "ěr duǒ lǐ",
+        "pinyin": "ěr duo lǐ",
         "meaning": "귀 안에",
         "audio": ""
       }
@@ -3631,7 +3631,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-102-p1",
         "hanzi": "发消息",
-        "pinyin": "fā xiāo xī",
+        "pinyin": "fā xiāo xi",
         "meaning": "메시지를 보내다",
         "audio": ""
       },
@@ -3695,7 +3695,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-104-p1",
         "hanzi": "发生事情",
-        "pinyin": "fā shēng shì qíng",
+        "pinyin": "fā shēng shì qing",
         "meaning": "일이 생기다",
         "audio": ""
       },
@@ -3894,7 +3894,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-110-p2",
         "hanzi": "这个方向",
-        "pinyin": "zhè gè fāngxiàng",
+        "pinyin": "zhè ge fāngxiàng",
         "meaning": "이 방향",
         "audio": ""
       },
@@ -3919,21 +3919,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0123-p1",
         "hanzi": "买房子",
-        "pinyin": "mǎi fángzǐ",
+        "pinyin": "mǎi fángzi",
         "meaning": "집을 사다",
         "audio": ""
       },
       {
         "id": "hsk3-n0123-p2",
         "hanzi": "租房子",
-        "pinyin": "zū fángzǐ",
+        "pinyin": "zū fángzi",
         "meaning": "집을 빌리다",
         "audio": ""
       },
       {
         "id": "hsk3-n0123-p3",
         "hanzi": "大房子",
-        "pinyin": "dà fángzǐ",
+        "pinyin": "dà fángzi",
         "meaning": "큰 집",
         "audio": ""
       }
@@ -3951,7 +3951,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-111-p1",
         "hanzi": "放桌子上",
-        "pinyin": "fàngzhuō zǐ shàng",
+        "pinyin": "fàng zhuō zi shàng",
         "meaning": "책상 위에 놓다",
         "audio": ""
       },
@@ -3983,21 +3983,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-112-p1",
         "hanzi": "学校放假",
-        "pinyin": "xué xiào fàngjiǎ",
+        "pinyin": "xué xiào fàngjià",
         "meaning": "학교가 방학하다",
         "audio": ""
       },
       {
         "id": "hsk3-112-p2",
         "hanzi": "放假了",
-        "pinyin": "fàngjiǎ le",
+        "pinyin": "fàngjià le",
         "meaning": "방학·휴가가 시작됐다",
         "audio": ""
       },
       {
         "id": "hsk3-112-p3",
         "hanzi": "放假以后",
-        "pinyin": "fàngjiǎ yǐ hòu",
+        "pinyin": "fàngjià yǐ hòu",
         "meaning": "방학 후",
         "audio": ""
       }
@@ -4253,7 +4253,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-121-p3",
         "hanzi": "附近有地铁站",
-        "pinyin": "fù jìn yǒu de tiě zhàn",
+        "pinyin": "fù jìn yǒu dì tiě zhàn",
         "meaning": "근처에 지하철역이 있다",
         "audio": ""
       }
@@ -4335,21 +4335,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-124-p1",
         "hanzi": "很干净",
-        "pinyin": "hěn gàn jìng",
+        "pinyin": "hěn gān jìng",
         "meaning": "매우 깨끗하다",
         "audio": ""
       },
       {
         "id": "hsk3-124-p2",
         "hanzi": "打扫干净",
-        "pinyin": "dǎ sǎogàn jìng",
+        "pinyin": "dǎ sǎo gān jìng",
         "meaning": "깨끗이 청소하다",
         "audio": ""
       },
       {
         "id": "hsk3-124-p3",
         "hanzi": "干净的房间",
-        "pinyin": "gàn jìng de fángjiān",
+        "pinyin": "gān jìng de fángjiān",
         "meaning": "깨끗한 방",
         "audio": ""
       }
@@ -4477,7 +4477,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-128-p3",
         "hanzi": "干得很好",
-        "pinyin": "gàn dé hěn hǎo",
+        "pinyin": "gàn de hěn hǎo",
         "meaning": "일을 잘하다",
         "audio": ""
       }
@@ -4669,7 +4669,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0146-p3",
         "hanzi": "更喜欢",
-        "pinyin": "gèng xǐ huān",
+        "pinyin": "gèng xǐ huan",
         "meaning": "더 좋아하다",
         "audio": ""
       }
@@ -4783,21 +4783,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-137-p1",
         "hanzi": "讲故事",
-        "pinyin": "jiǎng gù shì",
+        "pinyin": "jiǎng gù shi",
         "meaning": "이야기를 하다",
         "audio": ""
       },
       {
         "id": "hsk3-137-p2",
         "hanzi": "一个故事",
-        "pinyin": "yī gè gù shì",
+        "pinyin": "yī gè gù shi",
         "meaning": "이야기 하나",
         "audio": ""
       },
       {
         "id": "hsk3-137-p3",
         "hanzi": "有意思的故事",
-        "pinyin": "yǒu yì sī de gù shì",
+        "pinyin": "yǒu yì si de gù shi",
         "meaning": "재미있는 이야기",
         "audio": ""
       }
@@ -4829,7 +4829,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-138-p3",
         "hanzi": "刮得很大",
-        "pinyin": "guā dé hěn dà",
+        "pinyin": "guā de hěn dà",
         "meaning": "바람이 세게 불다",
         "audio": ""
       }
@@ -4911,7 +4911,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0154-p1",
         "hanzi": "朋友关系",
-        "pinyin": "péng yǒu guān xì",
+        "pinyin": "péng you guān xì",
         "meaning": "친구 관계",
         "audio": ""
       },
@@ -4925,7 +4925,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0154-p3",
         "hanzi": "和我没关系",
-        "pinyin": "hé wǒ méi guān xì",
+        "pinyin": "hé wǒ méi guān xi",
         "meaning": "나와 상관없다",
         "audio": ""
       }
@@ -4950,14 +4950,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-142-p2",
         "hanzi": "关心孩子",
-        "pinyin": "guān xīn hái zǐ",
+        "pinyin": "guān xīn hái zi",
         "meaning": "아이에게 관심을 가지다",
         "audio": ""
       },
       {
         "id": "hsk3-142-p3",
         "hanzi": "谢谢你的关心",
-        "pinyin": "xiè xiè nǐ de guān xīn",
+        "pinyin": "xiè xie nǐ de guān xīn",
         "meaning": "걱정해줘서 고마워",
         "audio": ""
       }
@@ -4982,7 +4982,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-143-p2",
         "hanzi": "关于这个问题",
-        "pinyin": "guān yú zhè gè wèn tí",
+        "pinyin": "guān yú zhè ge wèn tí",
         "meaning": "이 문제에 관하여",
         "audio": ""
       },
@@ -5085,7 +5085,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-147-p3",
         "hanzi": "过节的时候",
-        "pinyin": "guò jié de shí hòu",
+        "pinyin": "guò jié de shí hou",
         "meaning": "명절 때",
         "audio": ""
       }
@@ -5206,7 +5206,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-150-p2",
         "hanzi": "好多东西",
-        "pinyin": "hǎo duō dōng xī",
+        "pinyin": "hǎo duō dōng xi",
         "meaning": "아주 많은 물건",
         "audio": ""
       },
@@ -5270,7 +5270,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0165-p2",
         "hanzi": "好像不太舒服",
-        "pinyin": "hǎo xiàng bù tài shū fú",
+        "pinyin": "hǎo xiàng bù tài shū fu",
         "meaning": "몸이 별로 안 좋은 것 같다",
         "audio": ""
       },
@@ -5373,7 +5373,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-153-p3",
         "hanzi": "这件衣服很合适",
-        "pinyin": "zhè jiàn yī fú hěn hé shì",
+        "pinyin": "zhè jiàn yī fu hěn hé shì",
         "meaning": "이 옷이 잘 맞다",
         "audio": ""
       }
@@ -5597,7 +5597,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-161-p3",
         "hanzi": "漂亮的花园",
-        "pinyin": "piào liàng de huā yuán",
+        "pinyin": "piào liang de huā yuán",
         "meaning": "예쁜 정원",
         "audio": ""
       }
@@ -5679,21 +5679,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-164-p1",
         "hanzi": "还钱",
-        "pinyin": "hái qián",
+        "pinyin": "huán qián",
         "meaning": "돈을 갚다",
         "audio": ""
       },
       {
         "id": "hsk3-164-p2",
         "hanzi": "还书",
-        "pinyin": "hái shū",
+        "pinyin": "huán shū",
         "meaning": "책을 돌려주다",
         "audio": ""
       },
       {
         "id": "hsk3-164-p3",
         "hanzi": "还给我",
-        "pinyin": "hái gěi wǒ",
+        "pinyin": "huán gěi wǒ",
         "meaning": "나에게 돌려주다",
         "audio": ""
       }
@@ -5743,7 +5743,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-166-p1",
         "hanzi": "换衣服",
-        "pinyin": "huàn yī fú",
+        "pinyin": "huàn yī fu",
         "meaning": "옷을 갈아입다",
         "audio": ""
       },
@@ -5775,7 +5775,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-167-p1",
         "hanzi": "黄色衣服",
-        "pinyin": "huáng sè yī fú",
+        "pinyin": "huáng sè yī fu",
         "meaning": "노란 옷",
         "audio": ""
       },
@@ -5853,7 +5853,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0183-p3",
         "hanzi": "参加这个会",
-        "pinyin": "cān jiā zhè gè huì",
+        "pinyin": "cān jiā zhè ge huì",
         "meaning": "이 회의에 참석하다",
         "audio": ""
       }
@@ -5949,7 +5949,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0186-p3",
         "hanzi": "坐地铁或者公交车",
-        "pinyin": "zuò de tiě huò zhě gōng jiāo chē",
+        "pinyin": "zuò dì tiě huò zhě gōng jiāo chē",
         "meaning": "지하철이나 버스를 타다",
         "audio": ""
       }
@@ -5967,7 +5967,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-172-p1",
         "hanzi": "一只鸡",
-        "pinyin": "yī zhǐ jī",
+        "pinyin": "yī zhī jī",
         "meaning": "닭 한 마리",
         "audio": ""
       },
@@ -5999,21 +5999,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-170-p1",
         "hanzi": "几乎每天",
-        "pinyin": "jǐ hū měi tiān",
+        "pinyin": "jī hū měi tiān",
         "meaning": "거의 매일",
         "audio": ""
       },
       {
         "id": "hsk3-170-p2",
         "hanzi": "几乎一样",
-        "pinyin": "jǐ hū yī yàng",
+        "pinyin": "jī hū yī yàng",
         "meaning": "거의 같다",
         "audio": ""
       },
       {
         "id": "hsk3-170-p3",
         "hanzi": "几乎没有",
-        "pinyin": "jǐ hū méi yǒu",
+        "pinyin": "jī hū méi yǒu",
         "meaning": "거의 없다",
         "audio": ""
       }
@@ -6102,7 +6102,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-174-p2",
         "hanzi": "很着急",
-        "pinyin": "hěn zhe jí",
+        "pinyin": "hěn zháo jí",
         "meaning": "매우 초조하다",
         "audio": ""
       },
@@ -6127,7 +6127,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-175-p1",
         "hanzi": "记名字",
-        "pinyin": "jì míng zì",
+        "pinyin": "jì míng zi",
         "meaning": "이름을 기억하다",
         "audio": ""
       },
@@ -6141,7 +6141,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-175-p3",
         "hanzi": "记在本子上",
-        "pinyin": "jì zài běnzǐ shàng",
+        "pinyin": "jì zài běnzi shàng",
         "meaning": "공책에 적다",
         "audio": ""
       }
@@ -6198,14 +6198,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-176-p2",
         "hanzi": "这个季节",
-        "pinyin": "zhè gè jì jié",
+        "pinyin": "zhè ge jì jié",
         "meaning": "이 계절",
         "audio": ""
       },
       {
         "id": "hsk3-176-p3",
         "hanzi": "最喜欢的季节",
-        "pinyin": "zuì xǐ huān de jì jié",
+        "pinyin": "zuì xǐ huan de jì jié",
         "meaning": "가장 좋아하는 계절",
         "audio": ""
       }
@@ -6255,21 +6255,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-179-p1",
         "hanzi": "假期生活",
-        "pinyin": "jiǎ qī shēng huó",
+        "pinyin": "jià qī shēng huó",
         "meaning": "방학·휴가 생활",
         "audio": ""
       },
       {
         "id": "hsk3-179-p2",
         "hanzi": "假期去旅游",
-        "pinyin": "jiǎ qī qù lǚ yóu",
+        "pinyin": "jià qī qù lǚ yóu",
         "meaning": "휴가 때 여행 가다",
         "audio": ""
       },
       {
         "id": "hsk3-179-p3",
         "hanzi": "假期结束",
-        "pinyin": "jiǎ qī jié shù",
+        "pinyin": "jià qī jié shù",
         "meaning": "휴가가 끝나다",
         "audio": ""
       }
@@ -6461,7 +6461,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-184-p3",
         "hanzi": "和朋友见面",
-        "pinyin": "hé péng yǒu jiàn miàn",
+        "pinyin": "hé péng you jiàn miàn",
         "meaning": "친구를 만나다",
         "audio": ""
       }
@@ -6479,7 +6479,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-186-p1",
         "hanzi": "讲故事",
-        "pinyin": "jiǎng gù shì",
+        "pinyin": "jiǎng gù shi",
         "meaning": "이야기를 하다",
         "audio": ""
       },
@@ -6493,7 +6493,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-186-p3",
         "hanzi": "讲清楚",
-        "pinyin": "jiǎng qīng chǔ",
+        "pinyin": "jiǎng qīng chu",
         "meaning": "분명하게 설명하다",
         "audio": ""
       }
@@ -6550,7 +6550,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-187-p2",
         "hanzi": "一只脚",
-        "pinyin": "yī zhǐ jiǎo",
+        "pinyin": "yī zhī jiǎo",
         "meaning": "한쪽 발",
         "audio": ""
       },
@@ -6582,7 +6582,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0206-p2",
         "hanzi": "接孩子",
-        "pinyin": "jiē hái zǐ",
+        "pinyin": "jiē hái zi",
         "meaning": "아이를 데리러 가다",
         "audio": ""
       },
@@ -6909,7 +6909,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0216-p3",
         "hanzi": "多少钱一斤",
-        "pinyin": "duō shǎo qián yī jīn",
+        "pinyin": "duō shao qián yī jīn",
         "meaning": "한 근에 얼마예요?",
         "audio": ""
       }
@@ -6941,7 +6941,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-197-p3",
         "hanzi": "事情的经过",
-        "pinyin": "shì qíng de jīng guò",
+        "pinyin": "shì qing de jīng guò",
         "meaning": "일의 경과",
         "audio": ""
       }
@@ -7055,7 +7055,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-202-p1",
         "hanzi": "旧衣服",
-        "pinyin": "jiù yī fú",
+        "pinyin": "jiù yī fu",
         "meaning": "헌 옷",
         "audio": ""
       },
@@ -7119,21 +7119,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-203-p1",
         "hanzi": "一个句子",
-        "pinyin": "yī gè jù zǐ",
+        "pinyin": "yī gè jù zi",
         "meaning": "문장 하나",
         "audio": ""
       },
       {
         "id": "hsk3-203-p2",
         "hanzi": "写句子",
-        "pinyin": "xiě jù zǐ",
+        "pinyin": "xiě jù zi",
         "meaning": "문장을 쓰다",
         "audio": ""
       },
       {
         "id": "hsk3-203-p3",
         "hanzi": "读句子",
-        "pinyin": "dú jù zǐ",
+        "pinyin": "dú jù zi",
         "meaning": "문장을 읽다",
         "audio": ""
       }
@@ -7183,7 +7183,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-205-p1",
         "hanzi": "银行卡",
-        "pinyin": "yín xíng kǎ",
+        "pinyin": "yín háng kǎ",
         "meaning": "은행카드",
         "audio": ""
       },
@@ -7318,7 +7318,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-209-p2",
         "hanzi": "玩得开心",
-        "pinyin": "wándé kāi xīn",
+        "pinyin": "wán de kāi xīn",
         "meaning": "즐겁게 놀다",
         "audio": ""
       },
@@ -7421,7 +7421,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-213-p3",
         "hanzi": "渴得很",
-        "pinyin": "kě dé hěn",
+        "pinyin": "kě de hěn",
         "meaning": "몹시 목마르다",
         "audio": ""
       }
@@ -7446,7 +7446,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-211-p2",
         "hanzi": "可爱的孩子",
-        "pinyin": "kě ài de hái zǐ",
+        "pinyin": "kě ài de hái zi",
         "meaning": "귀여운 아이",
         "audio": ""
       },
@@ -7631,21 +7631,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-217-p1",
         "hanzi": "开空调",
-        "pinyin": "kāi kōngdiào",
+        "pinyin": "kāi kōngtiáo",
         "meaning": "에어컨을 켜다",
         "audio": ""
       },
       {
         "id": "hsk3-217-p2",
         "hanzi": "关空调",
-        "pinyin": "guān kōngdiào",
+        "pinyin": "guān kōngtiáo",
         "meaning": "에어컨을 끄다",
         "audio": ""
       },
       {
         "id": "hsk3-217-p3",
         "hanzi": "空调太冷",
-        "pinyin": "kōngdiào tài lěng",
+        "pinyin": "kōngtiáo tài lěng",
         "meaning": "에어컨이 너무 춥다",
         "audio": ""
       }
@@ -7677,7 +7677,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0240-p3",
         "hanzi": "哭得很伤心",
-        "pinyin": "kū dé hěn shāng xīn",
+        "pinyin": "kū de hěn shāng xīn",
         "meaning": "아주 슬프게 울다",
         "audio": ""
       }
@@ -7695,21 +7695,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-218-p1",
         "hanzi": "用筷子",
-        "pinyin": "yòngkuài zǐ",
+        "pinyin": "yòng kuài zi",
         "meaning": "젓가락을 사용하다",
         "audio": ""
       },
       {
         "id": "hsk3-218-p2",
         "hanzi": "一双筷子",
-        "pinyin": "yī shuāng kuài zǐ",
+        "pinyin": "yī shuāng kuài zi",
         "meaning": "젓가락 한 벌",
         "audio": ""
       },
       {
         "id": "hsk3-218-p3",
         "hanzi": "拿筷子",
-        "pinyin": "nákuài zǐ",
+        "pinyin": "ná kuài zi",
         "meaning": "젓가락을 들다",
         "audio": ""
       }
@@ -7798,7 +7798,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-221-p2",
         "hanzi": "蓝裙子",
-        "pinyin": "lán qún zǐ",
+        "pinyin": "lán qún zi",
         "meaning": "파란 치마",
         "audio": ""
       },
@@ -7830,7 +7830,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0245-p2",
         "hanzi": "老朋友",
-        "pinyin": "lǎo péng yǒu",
+        "pinyin": "lǎo péng you",
         "meaning": "오랜 친구",
         "audio": ""
       },
@@ -7965,7 +7965,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-224-p3",
         "hanzi": "历史故事",
-        "pinyin": "lì shǐ gù shì",
+        "pinyin": "lì shǐ gù shi",
         "meaning": "역사 이야기",
         "audio": ""
       }
@@ -8079,21 +8079,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-229-p1",
         "hanzi": "天气凉快",
-        "pinyin": "tiān qì liáng kuài",
+        "pinyin": "tiān qì liáng kuai",
         "meaning": "날씨가 시원하다",
         "audio": ""
       },
       {
         "id": "hsk3-229-p2",
         "hanzi": "很凉快",
-        "pinyin": "hěn liáng kuài",
+        "pinyin": "hěn liáng kuai",
         "meaning": "아주 시원하다",
         "audio": ""
       },
       {
         "id": "hsk3-229-p3",
         "hanzi": "这里很凉快",
-        "pinyin": "zhè lǐ hěn liáng kuài",
+        "pinyin": "zhè lǐ hěn liáng kuai",
         "meaning": "여기는 시원하다",
         "audio": ""
       }
@@ -8143,7 +8143,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-230-p1",
         "hanzi": "跟朋友聊",
-        "pinyin": "gēn péng yǒu liáo",
+        "pinyin": "gēn péng you liáo",
         "meaning": "친구와 이야기하다",
         "audio": ""
       },
@@ -8207,21 +8207,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-232-p1",
         "hanzi": "了解情况",
-        "pinyin": "le jiě qíng kuàng",
+        "pinyin": "liǎo jiě qíng kuàng",
         "meaning": "상황을 알아보다",
         "audio": ""
       },
       {
         "id": "hsk3-232-p2",
         "hanzi": "了解中国文化",
-        "pinyin": "le jiě zhōng guó wén huà",
+        "pinyin": "liǎo jiě zhōng guó wén huà",
         "meaning": "중국 문화를 이해하다",
         "audio": ""
       },
       {
         "id": "hsk3-232-p3",
         "hanzi": "更加了解",
-        "pinyin": "gèng jiā le jiě",
+        "pinyin": "gèng jiā liǎo jiě",
         "meaning": "더 잘 이해하다",
         "audio": ""
       }
@@ -8470,7 +8470,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-239-p2",
         "hanzi": "马路上",
-        "pinyin": "mǎ lù shàng",
+        "pinyin": "mǎ lù shang",
         "meaning": "도로 위에서",
         "audio": ""
       },
@@ -8605,7 +8605,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-242-p3",
         "hanzi": "三米长",
-        "pinyin": "sān mǐ zhǎng",
+        "pinyin": "sān mǐ cháng",
         "meaning": "길이 3미터",
         "audio": ""
       }
@@ -8655,21 +8655,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-245-p1",
         "hanzi": "我明白了",
-        "pinyin": "wǒ míng báile",
+        "pinyin": "wǒ míng bai le",
         "meaning": "이해했어",
         "audio": ""
       },
       {
         "id": "hsk3-245-p2",
         "hanzi": "说得很明白",
-        "pinyin": "shuō dé hěn míng bái",
+        "pinyin": "shuō de hěn míng bai",
         "meaning": "아주 분명하게 말하다",
         "audio": ""
       },
       {
         "id": "hsk3-245-p3",
         "hanzi": "不太明白",
-        "pinyin": "bù tài míng bái",
+        "pinyin": "bù tài míng bai",
         "meaning": "잘 이해되지 않다",
         "audio": ""
       }
@@ -8893,7 +8893,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-251-p3",
         "hanzi": "穿得很难看",
-        "pinyin": "chuāndé hěn nán kàn",
+        "pinyin": "chuān de hěn nán kàn",
         "meaning": "옷차림이 보기 안 좋다",
         "audio": ""
       }
@@ -8925,7 +8925,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0279-p3",
         "hanzi": "那个男人",
-        "pinyin": "nà gè nán rén",
+        "pinyin": "nà ge nán rén",
         "meaning": "저 남자",
         "audio": ""
       }
@@ -8950,7 +8950,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-247-p2",
         "hanzi": "男生宿舍",
-        "pinyin": "nán shēng sù shě",
+        "pinyin": "nán shēng sù shè",
         "meaning": "남학생 기숙사",
         "audio": ""
       },
@@ -9181,7 +9181,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0287-p3",
         "hanzi": "那个女人",
-        "pinyin": "nà gè nǚ rén",
+        "pinyin": "nà ge nǚ rén",
         "meaning": "저 여자",
         "audio": ""
       }
@@ -9206,7 +9206,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-257-p2",
         "hanzi": "女生宿舍",
-        "pinyin": "nǚ shēng sù shě",
+        "pinyin": "nǚ shēng sù shè",
         "meaning": "여학생 기숙사",
         "audio": ""
       },
@@ -9302,7 +9302,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-260-p2",
         "hanzi": "给朋友拍照",
-        "pinyin": "gěi péng yǒu pāi zhào",
+        "pinyin": "gěi péng you pāi zhào",
         "meaning": "친구의 사진을 찍어주다",
         "audio": ""
       },
@@ -9327,21 +9327,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-261-p1",
         "hanzi": "一个盘子",
-        "pinyin": "yī gè pán zǐ",
+        "pinyin": "yī gè pán zi",
         "meaning": "접시 하나",
         "audio": ""
       },
       {
         "id": "hsk3-261-p2",
         "hanzi": "盘子里",
-        "pinyin": "pán zǐ lǐ",
+        "pinyin": "pán zi lǐ",
         "meaning": "접시 안에",
         "audio": ""
       },
       {
         "id": "hsk3-261-p3",
         "hanzi": "洗盘子",
-        "pinyin": "xǐ pán zǐ",
+        "pinyin": "xǐ pán zi",
         "meaning": "접시를 씻다",
         "audio": ""
       }
@@ -9430,7 +9430,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-264-p2",
         "hanzi": "平时喜欢运动",
-        "pinyin": "píng shí xǐ huān yùn dòng",
+        "pinyin": "píng shí xǐ huan yùn dòng",
         "meaning": "평소 운동을 좋아하다",
         "audio": ""
       },
@@ -9455,21 +9455,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0296-p1",
         "hanzi": "一个瓶子",
-        "pinyin": "yī gè píng zǐ",
+        "pinyin": "yī gè píng zi",
         "meaning": "병 하나",
         "audio": ""
       },
       {
         "id": "hsk3-n0296-p2",
         "hanzi": "空瓶子",
-        "pinyin": "kōngpíng zǐ",
+        "pinyin": "kōng píng zi",
         "meaning": "빈 병",
         "audio": ""
       },
       {
         "id": "hsk3-n0296-p3",
         "hanzi": "瓶子里",
-        "pinyin": "píng zǐ lǐ",
+        "pinyin": "píng zi lǐ",
         "meaning": "병 안에",
         "audio": ""
       }
@@ -9590,7 +9590,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-266-p2",
         "hanzi": "其他地方",
-        "pinyin": "qí tā de fāng",
+        "pinyin": "qí tā dì fang",
         "meaning": "다른 곳",
         "audio": ""
       },
@@ -9629,7 +9629,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-269-p3",
         "hanzi": "从早上起",
-        "pinyin": "cóng zǎoshàng qǐ",
+        "pinyin": "cóng zǎoshang qǐ",
         "meaning": "아침부터",
         "audio": ""
       }
@@ -9789,7 +9789,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-271-p3",
         "hanzi": "前天晚上",
-        "pinyin": "qián tiān wǎn shàng",
+        "pinyin": "qián tiān wǎn shang",
         "meaning": "그저께 저녁",
         "audio": ""
       }
@@ -9807,21 +9807,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-272-p1",
         "hanzi": "说清楚",
-        "pinyin": "shuō qīng chǔ",
+        "pinyin": "shuō qīng chu",
         "meaning": "분명히 말하다",
         "audio": ""
       },
       {
         "id": "hsk3-272-p2",
         "hanzi": "看清楚",
-        "pinyin": "kàn qīng chǔ",
+        "pinyin": "kàn qīng chu",
         "meaning": "똑똑히 보다",
         "audio": ""
       },
       {
         "id": "hsk3-272-p3",
         "hanzi": "我很清楚",
-        "pinyin": "wǒ hěn qīng chǔ",
+        "pinyin": "wǒ hěn qīng chu",
         "meaning": "나는 잘 알고 있다",
         "audio": ""
       }
@@ -9839,21 +9839,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-273-p1",
         "hanzi": "跟老师请假",
-        "pinyin": "gēn lǎo shī qǐng jiǎ",
+        "pinyin": "gēn lǎo shī qǐng jià",
         "meaning": "선생님께 결석을 말하다",
         "audio": ""
       },
       {
         "id": "hsk3-273-p2",
         "hanzi": "请一天假",
-        "pinyin": "qǐng yī tiān jiǎ",
+        "pinyin": "qǐng yī tiān jià",
         "meaning": "하루 휴가를 내다",
         "audio": ""
       },
       {
         "id": "hsk3-273-p3",
         "hanzi": "因为生病请假",
-        "pinyin": "yīn wèi shēng bìng qǐng jiǎ",
+        "pinyin": "yīn wèi shēng bìng qǐng jià",
         "meaning": "아파서 휴가를 내다",
         "audio": ""
       }
@@ -9878,7 +9878,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-274-p2",
         "hanzi": "请朋友吃饭",
-        "pinyin": "qǐng péng yǒu chī fàn",
+        "pinyin": "qǐng péng you chī fàn",
         "meaning": "친구에게 밥을 사다",
         "audio": ""
       },
@@ -9917,7 +9917,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-275-p3",
         "hanzi": "秋天很凉快",
-        "pinyin": "qiū tiān hěn liáng kuài",
+        "pinyin": "qiū tiān hěn liáng kuai",
         "meaning": "가을에는 시원하다",
         "audio": ""
       }
@@ -9967,21 +9967,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-278-p1",
         "hanzi": "穿裙子",
-        "pinyin": "chuānqún zǐ",
+        "pinyin": "chuān qún zi",
         "meaning": "치마를 입다",
         "audio": ""
       },
       {
         "id": "hsk3-278-p2",
         "hanzi": "一条裙子",
-        "pinyin": "yī tiáo qún zǐ",
+        "pinyin": "yī tiáo qún zi",
         "meaning": "치마 한 벌",
         "audio": ""
       },
       {
         "id": "hsk3-278-p3",
         "hanzi": "蓝裙子",
-        "pinyin": "lán qún zǐ",
+        "pinyin": "lán qún zi",
         "meaning": "파란 치마",
         "audio": ""
       }
@@ -10063,21 +10063,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-281-p1",
         "hanzi": "我认得他",
-        "pinyin": "wǒ rèn dé tā",
+        "pinyin": "wǒ rèn de tā",
         "meaning": "나는 그를 알아본다",
         "audio": ""
       },
       {
         "id": "hsk3-281-p2",
         "hanzi": "你认得这个字吗",
-        "pinyin": "nǐ rèn dé zhè gè zì ma",
+        "pinyin": "nǐ rèn de zhè ge zì ma",
         "meaning": "이 글자를 알아요?",
         "audio": ""
       },
       {
         "id": "hsk3-281-p3",
         "hanzi": "认得路",
-        "pinyin": "rèn dé lù",
+        "pinyin": "rèn de lù",
         "meaning": "길을 알다",
         "audio": ""
       }
@@ -10095,21 +10095,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-282-p1",
         "hanzi": "我认为可以",
-        "pinyin": "wǒ rèn wèi kě yǐ",
+        "pinyin": "wǒ rèn wéi kě yǐ",
         "meaning": "나는 가능하다고 생각한다",
         "audio": ""
       },
       {
         "id": "hsk3-282-p2",
         "hanzi": "认为很重要",
-        "pinyin": "rèn wèi hěn zhòng yào",
+        "pinyin": "rèn wéi hěn zhòng yào",
         "meaning": "매우 중요하다고 생각하다",
         "audio": ""
       },
       {
         "id": "hsk3-282-p3",
         "hanzi": "你认为呢",
-        "pinyin": "nǐ rèn wèi ne",
+        "pinyin": "nǐ rèn wéi ne",
         "meaning": "너는 어떻게 생각해?",
         "audio": ""
       }
@@ -10255,7 +10255,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0321-p1",
         "hanzi": "扫地",
-        "pinyin": "sǎode",
+        "pinyin": "sǎo dì",
         "meaning": "바닥을 쓸다",
         "audio": ""
       },
@@ -10269,7 +10269,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0321-p3",
         "hanzi": "扫干净",
-        "pinyin": "sǎogàn jìng",
+        "pinyin": "sǎo gān jìng",
         "meaning": "깨끗이 쓸다",
         "audio": ""
       }
@@ -10383,21 +10383,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-289-p1",
         "hanzi": "一把勺子",
-        "pinyin": "yī bǎ sháo zǐ",
+        "pinyin": "yī bǎ sháo zi",
         "meaning": "숟가락 하나",
         "audio": ""
       },
       {
         "id": "hsk3-289-p2",
         "hanzi": "用勺子",
-        "pinyin": "yòngsháo zǐ",
+        "pinyin": "yòng sháo zi",
         "meaning": "숟가락을 사용하다",
         "audio": ""
       },
       {
         "id": "hsk3-289-p3",
         "hanzi": "拿勺子",
-        "pinyin": "násháo zǐ",
+        "pinyin": "ná sháo zi",
         "meaning": "숟가락을 들다",
         "audio": ""
       }
@@ -10454,7 +10454,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-291-p2",
         "hanzi": "身高多少",
-        "pinyin": "shēn gāo duō shǎo",
+        "pinyin": "shēn gāo duō shao",
         "meaning": "키가 얼마예요?",
         "audio": ""
       },
@@ -10479,7 +10479,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0328-p1",
         "hanzi": "一声谢谢",
-        "pinyin": "yī shēng xiè xiè",
+        "pinyin": "yī shēng xiè xie",
         "meaning": "감사하다는 말 한마디",
         "audio": ""
       },
@@ -10646,7 +10646,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0333-p2",
         "hanzi": "试衣服",
-        "pinyin": "shì yī fú",
+        "pinyin": "shì yī fu",
         "meaning": "옷을 입어보다",
         "audio": ""
       },
@@ -10710,7 +10710,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-295-p2",
         "hanzi": "世界各地",
-        "pinyin": "shì jiè gè de",
+        "pinyin": "shì jiè gè dì",
         "meaning": "세계 각지",
         "audio": ""
       },
@@ -10774,7 +10774,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-298-p2",
         "hanzi": "收到消息",
-        "pinyin": "shōu dào xiāo xī",
+        "pinyin": "shōu dào xiāo xi",
         "meaning": "소식을 받다",
         "audio": ""
       },
@@ -10895,21 +10895,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-301-p1",
         "hanzi": "王叔叔",
-        "pinyin": "wáng shū shū",
+        "pinyin": "wáng shū shu",
         "meaning": "왕 아저씨",
         "audio": ""
       },
       {
         "id": "hsk3-301-p2",
         "hanzi": "叔叔阿姨",
-        "pinyin": "shū shū ā yí",
+        "pinyin": "shū shu ā yí",
         "meaning": "아저씨와 아주머니",
         "audio": ""
       },
       {
         "id": "hsk3-301-p3",
         "hanzi": "去叔叔家",
-        "pinyin": "qù shū shū jiā",
+        "pinyin": "qù shū shu jiā",
         "meaning": "삼촌 댁에 가다",
         "audio": ""
       }
@@ -10941,7 +10941,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-302-p3",
         "hanzi": "种树",
-        "pinyin": "zhǒng shù",
+        "pinyin": "zhòng shù",
         "meaning": "나무를 심다",
         "audio": ""
       }
@@ -11030,14 +11030,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0345-p2",
         "hanzi": "一双筷子",
-        "pinyin": "yī shuāng kuài zǐ",
+        "pinyin": "yī shuāng kuài zi",
         "meaning": "젓가락 한 벌",
         "audio": ""
       },
       {
         "id": "hsk3-n0345-p3",
         "hanzi": "一双眼睛",
-        "pinyin": "yī shuāng yǎnjīng",
+        "pinyin": "yī shuāng yǎnjing",
         "meaning": "두 눈",
         "audio": ""
       }
@@ -11215,7 +11215,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-309-p1",
         "hanzi": "特别喜欢",
-        "pinyin": "tèbié xǐ huān",
+        "pinyin": "tèbié xǐ huan",
         "meaning": "특히 좋아하다",
         "audio": ""
       },
@@ -11293,7 +11293,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-311-p3",
         "hanzi": "喜欢体育",
-        "pinyin": "xǐ huān tǐ yù",
+        "pinyin": "xǐ huan tǐ yù",
         "meaning": "스포츠를 좋아하다",
         "audio": ""
       }
@@ -11382,7 +11382,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-314-p2",
         "hanzi": "跳得很高",
-        "pinyin": "tiào dé hěn gāo",
+        "pinyin": "tiào de hěn gāo",
         "meaning": "높이 뛰다",
         "audio": ""
       },
@@ -11446,14 +11446,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-316-p2",
         "hanzi": "挺有意思",
-        "pinyin": "tǐngyǒu yì sī",
+        "pinyin": "tǐng yǒu yì si",
         "meaning": "꽤 재미있다",
         "audio": ""
       },
       {
         "id": "hsk3-316-p3",
         "hanzi": "挺喜欢的",
-        "pinyin": "tǐngxǐ huān de",
+        "pinyin": "tǐng xǐ huan de",
         "meaning": "꽤 좋아한다",
         "audio": ""
       }
@@ -11510,7 +11510,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-318-p2",
         "hanzi": "同意这个办法",
-        "pinyin": "tóng yì zhè gè bàn fǎ",
+        "pinyin": "tóng yì zhè ge bàn fǎ",
         "meaning": "이 방법에 동의하다",
         "audio": ""
       },
@@ -11535,21 +11535,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-319-p1",
         "hanzi": "长头发",
-        "pinyin": "zhǎng tóu fā",
+        "pinyin": "cháng tóu fa",
         "meaning": "긴 머리",
         "audio": ""
       },
       {
         "id": "hsk3-319-p2",
         "hanzi": "剪头发",
-        "pinyin": "jiǎn tóu fā",
+        "pinyin": "jiǎn tóu fa",
         "meaning": "머리를 자르다",
         "audio": ""
       },
       {
         "id": "hsk3-319-p3",
         "hanzi": "头发很短",
-        "pinyin": "tóu fā hěn duǎn",
+        "pinyin": "tóu fa hěn duǎn",
         "meaning": "머리가 짧다",
         "audio": ""
       }
@@ -11645,7 +11645,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-322-p3",
         "hanzi": "腿很长",
-        "pinyin": "tuǐ hěn zhǎng",
+        "pinyin": "tuǐ hěn cháng",
         "meaning": "다리가 길다",
         "audio": ""
       }
@@ -11663,21 +11663,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-323-p1",
         "hanzi": "去外地",
-        "pinyin": "qù wài de",
+        "pinyin": "qù wài dì",
         "meaning": "타지에 가다",
         "audio": ""
       },
       {
         "id": "hsk3-323-p2",
         "hanzi": "外地工作",
-        "pinyin": "wài de gōng zuò",
+        "pinyin": "wài dì gōng zuò",
         "meaning": "타지에서 일하다",
         "audio": ""
       },
       {
         "id": "hsk3-323-p3",
         "hanzi": "从外地来",
-        "pinyin": "cóng wài de lái",
+        "pinyin": "cóng wài dì lái",
         "meaning": "타지에서 오다",
         "audio": ""
       }
@@ -11901,7 +11901,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-329-p3",
         "hanzi": "喜欢网球",
-        "pinyin": "xǐ huān wǎng qiú",
+        "pinyin": "xǐ huan wǎng qiú",
         "meaning": "테니스를 좋아하다",
         "audio": ""
       }
@@ -11926,7 +11926,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-330-p2",
         "hanzi": "这个网站",
-        "pinyin": "zhè gè wǎng zhàn",
+        "pinyin": "zhè ge wǎng zhàn",
         "meaning": "이 사이트",
         "audio": ""
       },
@@ -11951,7 +11951,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-331-p1",
         "hanzi": "忘记名字",
-        "pinyin": "wàng jì míng zì",
+        "pinyin": "wàng jì míng zi",
         "meaning": "이름을 잊다",
         "audio": ""
       },
@@ -11997,7 +11997,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0375-p3",
         "hanzi": "为孩子担心",
-        "pinyin": "wèi hái zǐ dān xīn",
+        "pinyin": "wèi hái zi dān xīn",
         "meaning": "아이 때문에 걱정하다",
         "audio": ""
       }
@@ -12029,7 +12029,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-333-p3",
         "hanzi": "为了孩子",
-        "pinyin": "wèi le hái zǐ",
+        "pinyin": "wèi le hái zi",
         "meaning": "아이를 위해",
         "audio": ""
       }
@@ -12093,7 +12093,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-334-p3",
         "hanzi": "了解文化",
-        "pinyin": "le jiě wén huà",
+        "pinyin": "liǎo jiě wén huà",
         "meaning": "문화를 이해하다",
         "audio": ""
       }
@@ -12111,21 +12111,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-335-p1",
         "hanzi": "屋子里",
-        "pinyin": "wū zǐ lǐ",
+        "pinyin": "wū zi lǐ",
         "meaning": "방 안에",
         "audio": ""
       },
       {
         "id": "hsk3-335-p2",
         "hanzi": "打扫屋子",
-        "pinyin": "dǎ sǎowū zǐ",
+        "pinyin": "dǎ sǎo wū zi",
         "meaning": "방을 청소하다",
         "audio": ""
       },
       {
         "id": "hsk3-335-p3",
         "hanzi": "小屋子",
-        "pinyin": "xiǎo wū zǐ",
+        "pinyin": "xiǎo wū zi",
         "meaning": "작은 방",
         "audio": ""
       }
@@ -12342,7 +12342,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-340-p2",
         "hanzi": "喜爱音乐",
-        "pinyin": "xǐ ài yīn lè",
+        "pinyin": "xǐ ài yīn yuè",
         "meaning": "음악을 좋아하다",
         "audio": ""
       },
@@ -12477,7 +12477,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-342-p3",
         "hanzi": "先休息一下",
-        "pinyin": "xiān xiū xīyī xià",
+        "pinyin": "xiān xiū xi yī xià",
         "meaning": "먼저 잠깐 쉬다",
         "audio": ""
       }
@@ -12559,21 +12559,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-345-p1",
         "hanzi": "一个箱子",
-        "pinyin": "yī gè xiāng zǐ",
+        "pinyin": "yī gè xiāng zi",
         "meaning": "상자 하나",
         "audio": ""
       },
       {
         "id": "hsk3-345-p2",
         "hanzi": "箱子里",
-        "pinyin": "xiāng zǐ lǐ",
+        "pinyin": "xiāng zi lǐ",
         "meaning": "상자 안에",
         "audio": ""
       },
       {
         "id": "hsk3-345-p3",
         "hanzi": "打开箱子",
-        "pinyin": "dǎ kāi xiāng zǐ",
+        "pinyin": "dǎ kāi xiāng zi",
         "meaning": "상자를 열다",
         "audio": ""
       }
@@ -12623,7 +12623,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-348-p1",
         "hanzi": "像妈妈",
-        "pinyin": "xiàng mā mā",
+        "pinyin": "xiàng mā ma",
         "meaning": "엄마를 닮다",
         "audio": ""
       },
@@ -12662,14 +12662,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-347-p2",
         "hanzi": "一台相机",
-        "pinyin": "yī tái xiāngjī",
+        "pinyin": "yī tái xiàngjī",
         "meaning": "카메라 한 대",
         "audio": ""
       },
       {
         "id": "hsk3-347-p3",
         "hanzi": "买相机",
-        "pinyin": "mǎi xiāngjī",
+        "pinyin": "mǎi xiàngjī",
         "meaning": "카메라를 사다",
         "audio": ""
       }
@@ -12733,7 +12733,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-350-p3",
         "hanzi": "路上小心",
-        "pinyin": "lù shàng xiǎo xīn",
+        "pinyin": "lù shang xiǎo xīn",
         "meaning": "가는 길 조심해",
         "audio": ""
       }
@@ -13071,21 +13071,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-358-p1",
         "hanzi": "拿行李",
-        "pinyin": "náxíng lǐ",
+        "pinyin": "ná xíng li",
         "meaning": "짐을 들다",
         "audio": ""
       },
       {
         "id": "hsk3-358-p2",
         "hanzi": "收拾行李",
-        "pinyin": "shōu shíxíng lǐ",
+        "pinyin": "shōu shi xíng li",
         "meaning": "짐을 챙기다",
         "audio": ""
       },
       {
         "id": "hsk3-358-p3",
         "hanzi": "行李箱",
-        "pinyin": "xíng lǐ xiāng",
+        "pinyin": "xíng li xiāng",
         "meaning": "여행 가방",
         "audio": ""
       }
@@ -13135,21 +13135,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-360-p1",
         "hanzi": "休假一天",
-        "pinyin": "xiū jiǎ yī tiān",
+        "pinyin": "xiū jià yī tiān",
         "meaning": "하루 휴가를 내다",
         "audio": ""
       },
       {
         "id": "hsk3-360-p2",
         "hanzi": "正在休假",
-        "pinyin": "zhèng zài xiū jiǎ",
+        "pinyin": "zhèng zài xiū jià",
         "meaning": "휴가 중이다",
         "audio": ""
       },
       {
         "id": "hsk3-360-p3",
         "hanzi": "休假以后",
-        "pinyin": "xiū jiǎ yǐ hòu",
+        "pinyin": "xiū jià yǐ hòu",
         "meaning": "휴가 후",
         "audio": ""
       }
@@ -13181,7 +13181,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-361-p3",
         "hanzi": "有这个需要",
-        "pinyin": "yǒu zhè gè xū yào",
+        "pinyin": "yǒu zhè ge xū yào",
         "meaning": "이런 필요가 있다",
         "audio": ""
       }
@@ -13206,7 +13206,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-362-p2",
         "hanzi": "选衣服",
-        "pinyin": "xuǎn yī fú",
+        "pinyin": "xuǎn yī fu",
         "meaning": "옷을 고르다",
         "audio": ""
       },
@@ -13270,7 +13270,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-364-p2",
         "hanzi": "这个学期",
-        "pinyin": "zhè gè xué qī",
+        "pinyin": "zhè ge xué qī",
         "meaning": "이번 학기",
         "audio": ""
       },
@@ -13359,7 +13359,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-365-p1",
         "hanzi": "一只羊",
-        "pinyin": "yī zhǐ yáng",
+        "pinyin": "yī zhī yáng",
         "meaning": "양 한 마리",
         "audio": ""
       },
@@ -13405,7 +13405,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-366-p3",
         "hanzi": "养孩子",
-        "pinyin": "yǎng hái zǐ",
+        "pinyin": "yǎng hái zi",
         "meaning": "아이를 키우다",
         "audio": ""
       }
@@ -13423,21 +13423,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-367-p1",
         "hanzi": "要求很高",
-        "pinyin": "yào qiú hěn gāo",
+        "pinyin": "yāo qiú hěn gāo",
         "meaning": "요구 수준이 높다",
         "audio": ""
       },
       {
         "id": "hsk3-367-p2",
         "hanzi": "按要求做",
-        "pinyin": "àn yào qiú zuò",
+        "pinyin": "àn yāo qiú zuò",
         "meaning": "요구대로 하다",
         "audio": ""
       },
       {
         "id": "hsk3-367-p3",
         "hanzi": "提出要求",
-        "pinyin": "tí chū yào qiú",
+        "pinyin": "tí chū yāo qiú",
         "meaning": "요구를 제시하다",
         "audio": ""
       }
@@ -13526,7 +13526,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-371-p2",
         "hanzi": "一共多少钱",
-        "pinyin": "yī gòng duō shǎo qián",
+        "pinyin": "yī gòng duō shao qián",
         "meaning": "모두 얼마예요?",
         "audio": ""
       },
@@ -13661,7 +13661,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-375-p3",
         "hanzi": "以前的朋友",
-        "pinyin": "yǐ qián de péng yǒu",
+        "pinyin": "yǐ qián de péng you",
         "meaning": "예전 친구",
         "audio": ""
       }
@@ -13743,21 +13743,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-378-p1",
         "hanzi": "我以为你知道",
-        "pinyin": "wǒ yǐ wèi nǐ zhī dào",
+        "pinyin": "wǒ yǐ wéi nǐ zhī dào",
         "meaning": "네가 아는 줄 알았다",
         "audio": ""
       },
       {
         "id": "hsk3-378-p2",
         "hanzi": "还以为",
-        "pinyin": "hái yǐ wèi",
+        "pinyin": "hái yǐ wéi",
         "meaning": "~인 줄 알았는데",
         "audio": ""
       },
       {
         "id": "hsk3-378-p3",
         "hanzi": "以为是真的",
-        "pinyin": "yǐ wèi shìzhēn de",
+        "pinyin": "yǐ wéi shì zhēn de",
         "meaning": "진짜인 줄 알다",
         "audio": ""
       }
@@ -13903,21 +13903,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-382-p1",
         "hanzi": "听音乐",
-        "pinyin": "tīng yīn lè",
+        "pinyin": "tīng yīn yuè",
         "meaning": "음악을 듣다",
         "audio": ""
       },
       {
         "id": "hsk3-382-p2",
         "hanzi": "喜欢音乐",
-        "pinyin": "xǐ huān yīn lè",
+        "pinyin": "xǐ huan yīn yuè",
         "meaning": "음악을 좋아하다",
         "audio": ""
       },
       {
         "id": "hsk3-382-p3",
         "hanzi": "中国音乐",
-        "pinyin": "zhōng guó yīn lè",
+        "pinyin": "zhōng guó yīn yuè",
         "meaning": "중국 음악",
         "audio": ""
       }
@@ -13935,21 +13935,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-383-p1",
         "hanzi": "去银行",
-        "pinyin": "qù yín xíng",
+        "pinyin": "qù yín háng",
         "meaning": "은행에 가다",
         "audio": ""
       },
       {
         "id": "hsk3-383-p2",
         "hanzi": "在银行工作",
-        "pinyin": "zài yín xíng gōng zuò",
+        "pinyin": "zài yín háng gōng zuò",
         "meaning": "은행에서 일하다",
         "audio": ""
       },
       {
         "id": "hsk3-383-p3",
         "hanzi": "银行门口",
-        "pinyin": "yín xíng mén kǒu",
+        "pinyin": "yín háng mén kǒu",
         "meaning": "은행 입구",
         "audio": ""
       }
@@ -13967,21 +13967,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0437-p1",
         "hanzi": "办银行卡",
-        "pinyin": "bàn yín xíng kǎ",
+        "pinyin": "bàn yín háng kǎ",
         "meaning": "은행카드를 만들다",
         "audio": ""
       },
       {
         "id": "hsk3-n0437-p2",
         "hanzi": "用银行卡",
-        "pinyin": "yòngyín xíng kǎ",
+        "pinyin": "yòng yín háng kǎ",
         "meaning": "은행카드를 사용하다",
         "audio": ""
       },
       {
         "id": "hsk3-n0437-p3",
         "hanzi": "一张银行卡",
-        "pinyin": "yī zhāng yín xíng kǎ",
+        "pinyin": "yī zhāng yín háng kǎ",
         "meaning": "은행카드 한 장",
         "audio": ""
       }
@@ -14237,7 +14237,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-389-p3",
         "hanzi": "邮箱地址",
-        "pinyin": "yóu xiāng de zhǐ",
+        "pinyin": "yóu xiāng dì zhǐ",
         "meaning": "이메일 주소",
         "audio": ""
       }
@@ -14269,7 +14269,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-392-p3",
         "hanzi": "有关这个问题",
-        "pinyin": "yǒu guān zhè gè wèn tí",
+        "pinyin": "yǒu guān zhè ge wèn tí",
         "meaning": "이 문제에 관하여",
         "audio": ""
       }
@@ -14358,7 +14358,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-395-p2",
         "hanzi": "又大又漂亮",
-        "pinyin": "yòu dà yòu piào liàng",
+        "pinyin": "yòu dà yòu piào liang",
         "meaning": "크고 예쁘다",
         "audio": ""
       },
@@ -14397,7 +14397,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-396-p3",
         "hanzi": "喜欢羽毛球",
-        "pinyin": "xǐ huān yǔmáo qiú",
+        "pinyin": "xǐ huan yǔmáo qiú",
         "meaning": "배드민턴을 좋아하다",
         "audio": ""
       }
@@ -14486,14 +14486,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-398-p2",
         "hanzi": "遇到朋友",
-        "pinyin": "yù dào péng yǒu",
+        "pinyin": "yù dào péng you",
         "meaning": "친구를 우연히 만나다",
         "audio": ""
       },
       {
         "id": "hsk3-398-p3",
         "hanzi": "遇到困难",
-        "pinyin": "yù dào kùn nán",
+        "pinyin": "yù dào kùn nan",
         "meaning": "어려움을 겪다",
         "audio": ""
       }
@@ -14511,14 +14511,14 @@ window.HSK_DATA = [
       {
         "id": "hsk3-399-p1",
         "hanzi": "遇见朋友",
-        "pinyin": "yù jiàn péng yǒu",
+        "pinyin": "yù jiàn péng you",
         "meaning": "친구를 우연히 만나다",
         "audio": ""
       },
       {
         "id": "hsk3-399-p2",
         "hanzi": "在路上遇见",
-        "pinyin": "zài lù shàng yù jiàn",
+        "pinyin": "zài lù shang yù jiàn",
         "meaning": "길에서 우연히 만나다",
         "audio": ""
       },
@@ -14646,7 +14646,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-402-p2",
         "hanzi": "越学越有意思",
-        "pinyin": "yuè xué yuè yǒu yì sī",
+        "pinyin": "yuè xué yuè yǒu yì si",
         "meaning": "배울수록 재미있다",
         "audio": ""
       },
@@ -14671,21 +14671,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-401-p1",
         "hanzi": "看月亮",
-        "pinyin": "kàn yuè liàng",
+        "pinyin": "kàn yuè liang",
         "meaning": "달을 보다",
         "audio": ""
       },
       {
         "id": "hsk3-401-p2",
         "hanzi": "月亮很圆",
-        "pinyin": "yuè liàng hěn yuán",
+        "pinyin": "yuè liang hěn yuán",
         "meaning": "달이 둥글다",
         "audio": ""
       },
       {
         "id": "hsk3-401-p3",
         "hanzi": "天上的月亮",
-        "pinyin": "tiān shàng de yuè liàng",
+        "pinyin": "tiān shàng de yuè liang",
         "meaning": "하늘의 달",
         "audio": ""
       }
@@ -14799,21 +14799,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-405-p1",
         "hanzi": "很脏",
-        "pinyin": "hěn zàng",
+        "pinyin": "hěn zāng",
         "meaning": "매우 더럽다",
         "audio": ""
       },
       {
         "id": "hsk3-405-p2",
         "hanzi": "衣服脏了",
-        "pinyin": "yī fú zàng le",
+        "pinyin": "yī fu zāng le",
         "meaning": "옷이 더러워졌다",
         "audio": ""
       },
       {
         "id": "hsk3-405-p3",
         "hanzi": "又脏又乱",
-        "pinyin": "yòu zàng yòu luàn",
+        "pinyin": "yòu zāng yòu luàn",
         "meaning": "더럽고 어수선하다",
         "audio": ""
       }
@@ -14870,7 +14870,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-406-p2",
         "hanzi": "你觉得怎样",
-        "pinyin": "nǐ jué dé zěn yàng",
+        "pinyin": "nǐ jué de zěn yàng",
         "meaning": "어떻게 생각해?",
         "audio": ""
       },
@@ -14973,7 +14973,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-408-p3",
         "hanzi": "长得很快",
-        "pinyin": "zhǎng dé hěn kuài",
+        "pinyin": "zhǎng de hěn kuài",
         "meaning": "빨리 자라다",
         "audio": ""
       }
@@ -14991,21 +14991,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-409-p1",
         "hanzi": "别着急",
-        "pinyin": "bié zhe jí",
+        "pinyin": "bié zháo jí",
         "meaning": "조급해하지 마",
         "audio": ""
       },
       {
         "id": "hsk3-409-p2",
         "hanzi": "很着急",
-        "pinyin": "hěn zhe jí",
+        "pinyin": "hěn zháo jí",
         "meaning": "매우 초조하다",
         "audio": ""
       },
       {
         "id": "hsk3-409-p3",
         "hanzi": "为这件事着急",
-        "pinyin": "wèi zhè jiàn shì zhe jí",
+        "pinyin": "wèi zhè jiàn shì zháo jí",
         "meaning": "이 일 때문에 걱정하다",
         "audio": ""
       }
@@ -15023,7 +15023,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-410-p1",
         "hanzi": "照镜子",
-        "pinyin": "zhào jìng zǐ",
+        "pinyin": "zhào jìng zi",
         "meaning": "거울을 보다",
         "audio": ""
       },
@@ -15055,7 +15055,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-411-p1",
         "hanzi": "照顾孩子",
-        "pinyin": "zhào gù hái zǐ",
+        "pinyin": "zhào gù hái zi",
         "meaning": "아이를 돌보다",
         "audio": ""
       },
@@ -15119,21 +15119,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-413-p1",
         "hanzi": "给朋友照相",
-        "pinyin": "gěi péng yǒu zhào xiāng",
+        "pinyin": "gěi péng you zhào xiàng",
         "meaning": "친구 사진을 찍어주다",
         "audio": ""
       },
       {
         "id": "hsk3-413-p2",
         "hanzi": "一起照相",
-        "pinyin": "yī qǐ zhào xiāng",
+        "pinyin": "yī qǐ zhào xiàng",
         "meaning": "함께 사진 찍다",
         "audio": ""
       },
       {
         "id": "hsk3-413-p3",
         "hanzi": "在这里照相",
-        "pinyin": "zài zhè lǐ zhào xiāng",
+        "pinyin": "zài zhè lǐ zhào xiàng",
         "meaning": "여기서 사진을 찍다",
         "audio": ""
       }
@@ -15158,7 +15158,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-415-p2",
         "hanzi": "直到晚上",
-        "pinyin": "zhí dào wǎn shàng",
+        "pinyin": "zhí dào wǎn shang",
         "meaning": "저녁까지",
         "audio": ""
       },
@@ -15190,7 +15190,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0475-p2",
         "hanzi": "只想休息",
-        "pinyin": "zhǐ xiǎng xiū xī",
+        "pinyin": "zhǐ xiǎng xiū xi",
         "meaning": "쉬고만 싶다",
         "audio": ""
       },
@@ -15254,7 +15254,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-416-p2",
         "hanzi": "只能坐地铁",
-        "pinyin": "zhǐ néng zuò de tiě",
+        "pinyin": "zhǐ néng zuò dì tiě",
         "meaning": "지하철을 탈 수밖에 없다",
         "audio": ""
       },
@@ -15453,7 +15453,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-422-p3",
         "hanzi": "终于明白了",
-        "pinyin": "zhōng yú míng báile",
+        "pinyin": "zhōng yú míng bai le",
         "meaning": "드디어 이해했다",
         "audio": ""
       }
@@ -15542,7 +15542,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-425-p2",
         "hanzi": "周末休息",
-        "pinyin": "zhōu mòxiū xī",
+        "pinyin": "zhōu mò xiū xi",
         "meaning": "주말에 쉬다",
         "audio": ""
       },
@@ -15727,21 +15727,21 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0492-p1",
         "hanzi": "桌子",
-        "pinyin": "zhuō zǐ",
+        "pinyin": "zhuō zi",
         "meaning": "탁자",
         "audio": ""
       },
       {
         "id": "hsk3-n0492-p2",
         "hanzi": "椅子",
-        "pinyin": "yǐ zǐ",
+        "pinyin": "yǐ zi",
         "meaning": "의자",
         "audio": ""
       },
       {
         "id": "hsk3-n0492-p3",
         "hanzi": "裤子",
-        "pinyin": "kù zǐ",
+        "pinyin": "kù zi",
         "meaning": "바지",
         "audio": ""
       }
@@ -15759,7 +15759,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-n0493-p1",
         "hanzi": "总觉得",
-        "pinyin": "zǒngjué dé",
+        "pinyin": "zǒng jué de",
         "meaning": "늘 ~라고 느끼다",
         "audio": ""
       },
@@ -15837,7 +15837,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-433-p3",
         "hanzi": "嘴巴疼",
-        "pinyin": "zuǐ bā téng",
+        "pinyin": "zuǐ ba téng",
         "meaning": "입이 아프다",
         "audio": ""
       }
@@ -15951,7 +15951,7 @@ window.HSK_DATA = [
       {
         "id": "hsk3-439-p1",
         "hanzi": "去朋友家做客",
-        "pinyin": "qù péng yǒu jiā zuò kè",
+        "pinyin": "qù péng you jiā zuò kè",
         "meaning": "친구 집에 손님으로 가다",
         "audio": ""
       },
