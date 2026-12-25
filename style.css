@@ -1307,3 +1307,7 @@ dialog#introDialog:not([open]){display:none!important}
 .brand-icon img{display:block;width:100%;height:100%;object-fit:contain}
 .stache-row{margin:0 0 12px;padding:10px 14px;border-radius:14px;background:#f4efdc}.stache-row label{display:flex;gap:10px;align-items:center;min-height:32px;font-size:14px;font-weight:700;cursor:pointer}.stache-row input{width:22px;height:22px;accent-color:#5d8a4a}
 .welcome-enter small{color:#4d6a3d;opacity:1}.welcome-enter{color:#2f4a2c}
+
+/* 아이폰 홈 화면 앱: iOS가 화면 맨 위를 흐리게 덮는 것 막기 (맨 위에 고정된 11px 띠의 색을 읽어 상태 줄을 채움, 화면에는 안 보임) */
+.status-strip{position:fixed;top:0;left:0;right:0;height:11px;z-index:2147483647;pointer-events:none;background-color:var(--paper);-webkit-background-clip:text;background-clip:text}
+body:has(#gameApp[hidden]) .status-strip{background-color:#fbf2d6}
