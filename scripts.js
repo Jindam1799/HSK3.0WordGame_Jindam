@@ -112,7 +112,7 @@
       if(!max)break;const group=document.createElement('optgroup');group.label=`${size}개씩`;
       for(let start=1;start<=max;start+=size){
         const o=document.createElement('option'),n=sectionWords(level,{start,size}).length,end=Math.min(start+size-1,max);
-        o.value=`${start}-${size}`;o.textContent=`${start}~${end}번`+(n<end-start+1?` · ${n}단어 (🔒${end-start+1-n})`:'');o.disabled=n<4;group.append(o);
+        o.value=`${start}-${size}`;o.textContent=`${start}~${end}번`+(n<end-start+1?` · ${n}단어 (${end-start+1-n})`:'');o.disabled=n<4;group.append(o);
       }
       sel.append(group);
     }
@@ -240,7 +240,7 @@
       const amount=document.createElement('span');amount.textContent=total?`${count.toLocaleString()} / ${total.toLocaleString()} 단어`:'어휘 준비 중';
       const ratio=document.createElement('strong');ratio.textContent=total?`${percent}%`:'—';detail.append(amount,ratio);row.append(heading,bar,detail);
       if(total){const memo=document.createElement('p');memo.className='study-memory';memo.innerHTML=`<span>오래 기억하는 단어 <b>${known}</b></span><span>오늘 복습할 단어 <b>${due}</b></span>`;row.append(memo);}
-      if(lockedCount(level)){const lk=document.createElement('p');lk.className='lock-note';lk.textContent=`🔒 ${lockedCount(level).toLocaleString()}단어(30%)는 수강생판 전용이에요. 진담중국어 수강생이 되면 모두 열려요!`;row.append(lk);}
+      if(lockedCount(level)){const lk=document.createElement('p');lk.className='lock-note';lk.textContent=` ${lockedCount(level).toLocaleString()}단어(30%)는 수강생판 전용이에요. 진담중국어 수강생이 되면 모두 열려요!`;row.append(lk);}
       $('studyRows').append(row);
     }
     $('studyNote').textContent=studyStorageOK&&memoryStorageOK?'답을 확인한 기본 단어를 기록해요. 같은 단어는 한 번만 세고 짝꿍어휘는 제외해요. ‘오래 기억하는 단어’는 간격을 두고 세 번 이상 연달아 맞힌 단어예요. 틀린 단어는 다음 판에 먼저 다시 나와요.':'현재 브라우저에 기록을 저장할 수 없어요. 이번 접속 중의 기록만 표시되며, 새로고침하면 사라질 수 있어요.';
@@ -251,20 +251,20 @@
     return a;
   };
   const GROWTH = {
-    petal:{name:'마음꽃',icon:'🌷',routes:[
-      {id:'sunflower',name:'햇살의 길',final:'황금 해바라기',gift:'햇살 보석',badge:'☀️'},
-      {id:'rose',name:'우아함의 길',final:'여왕 장미',gift:'장미 보석',badge:'🌹'},
-      {id:'hibiscus',name:'용기의 길',final:'용감한 무궁화',gift:'용기 보석',badge:'🌺'}
+    petal:{name:'마음꽃',icon:'',routes:[
+      {id:'sunflower',name:'햇살의 길',final:'황금 해바라기',gift:'햇살 보석',badge:''},
+      {id:'rose',name:'우아함의 길',final:'여왕 장미',gift:'장미 보석',badge:''},
+      {id:'hibiscus',name:'용기의 길',final:'용감한 무궁화',gift:'용기 보석',badge:''}
     ]},
-    mushroom:{name:'마음송이',icon:'🍄',routes:[
-      {id:'matsutake',name:'든든함의 길',final:'대왕 송이버섯',gift:'숲의 보석',badge:'🌲'},
-      {id:'horn',name:'멋쟁이의 길',final:'멋쟁이 뿔버섯',gift:'뿔 보석',badge:'🔶'},
-      {id:'reishi',name:'윤기의 길',final:'잘생긴 영지버섯',gift:'호박 보석',badge:'🟠'}
+    mushroom:{name:'마음송이',icon:'',routes:[
+      {id:'matsutake',name:'든든함의 길',final:'대왕 송이버섯',gift:'숲의 보석',badge:''},
+      {id:'horn',name:'멋쟁이의 길',final:'멋쟁이 뿔버섯',gift:'뿔 보석',badge:''},
+      {id:'reishi',name:'윤기의 길',final:'잘생긴 영지버섯',gift:'호박 보석',badge:''}
     ]},
-    succulent:{name:'마음담이',icon:'🪴',routes:[
-      {id:'undulata',name:'물결의 길',final:'거대한 온두라타',gift:'물결 보석',badge:'💧'},
-      {id:'euphorbia',name:'새침함의 길',final:'새침한 괴마옥',gift:'잎새 보석',badge:'🍃'},
-      {id:'cactus',name:'끈기의 길',final:'끈질긴 칵투스',gift:'사막 보석',badge:'🌵'}
+    succulent:{name:'마음담이',icon:'',routes:[
+      {id:'undulata',name:'물결의 길',final:'거대한 온두라타',gift:'물결 보석',badge:''},
+      {id:'euphorbia',name:'새침함의 길',final:'새침한 괴마옥',gift:'잎새 보석',badge:''},
+      {id:'cactus',name:'끈기의 길',final:'끈질긴 칵투스',gift:'사막 보석',badge:''}
     ]}
   };
   const STUDENT_PETS=['clover','berry','tree'];
@@ -274,15 +274,15 @@
   if(EDITION==='free')try{for(let i=0;i<3;i++){const f=JSON.parse(localStorage.getItem(forestKey(i))||'null')?.family;if(f==='succulent')FREE_LEGACY.add(f);}}catch{}
   const petAllowed=pet=>!FREE_LOCKED.includes(pet)||Boolean(STUDENT_BG)||FREE_LEGACY.has(pet);
   Object.assign(GROWTH,{
-    clover:{name:'마음잎',icon:'🍀',routes:[
+    clover:{name:'마음잎',icon:'',routes:[
       {id:'lucky',name:'행운의 길',final:'행운의 네잎클로버',gift:'행운 보석'},
       {id:'silver',name:'달빛의 길',final:'달빛 은빛클로버',gift:'달빛 보석'},
       {id:'crimson',name:'다정함의 길',final:'다정한 붉은토끼풀',gift:'다정 보석'}]},
-    berry:{name:'마음열매',icon:'🍓',routes:[
+    berry:{name:'마음열매',icon:'',routes:[
       {id:'strawberry',name:'달콤함의 길',final:'달콤한 왕딸기',gift:'딸기 보석'},
       {id:'blueberry',name:'별빛의 길',final:'별빛 블루베리',gift:'별빛 보석'},
       {id:'raspberry',name:'생기의 길',final:'생기 가득 산딸기',gift:'생기 보석'}]},
-    tree:{name:'마음나무',icon:'🌳',routes:[
+    tree:{name:'마음나무',icon:'',routes:[
       {id:'oak',name:'든든함의 길',final:'든든한 참나무',gift:'참나무 보석'},
       {id:'willow',name:'바람의 길',final:'바람결 버드나무',gift:'바람 보석'},
       {id:'ginkgo',name:'황금빛의 길',final:'황금빛 은행나무',gift:'은행 보석'}]}
@@ -1133,14 +1133,14 @@
   const LOOK_DEFAULT = Object.freeze({pet:'', color:'original', head:'none', face:'none', neck:'none', scene:'meadow', back:'none', charm:'none', name:''});
   // [id, label, icon or color, required level]. Unlocks never consume 양분.
   const WARDROBE = {
-    pet: {label:'01 · Lv.3 성장 계열 선택',items:[['petal','마음꽃','🌷',3],['mushroom','마음송이','🍄',3],['succulent','마음담이','🪴',3]]},
+    pet: {label:'01 · Lv.3 성장 계열 선택',items:[['petal','마음꽃','',3],['mushroom','마음송이','',3],['succulent','마음담이','',3]]},
     color: {label:'02 · 친구 분위기 색',items:[['original','원래 색','conic-gradient(#f2c94c,#e98a6a,#9fb8d9,#8cbf5a,#f2c94c)',1],['spring','봄 벚꽃','#f4b6c8',1],['summer','여름 햇살','#f2c94c',1],['autumn','가을 단풍','#d9653b',1],['winter','겨울 눈꽃','#eef1f4',1],['sunset','노을','#f08a5d',3],['dawn','새벽 하늘','#c9b8e0',3],['moon','달빛','#9fb8d9',5]]},
-    head: {label:'03 · 머리 장식',items:[['none','없음','—',1],['ribbon','리본','🎀',1],['flower','꽃','🌼',2],['tigerhat','호랑이 모자 虎头帽','🐯',1],['cap','모자','🧢',3],['crown','왕관','👑',5],['wizard','마법 모자','🧙',8]]},
-    face: {label:'04 · 얼굴 장식',items:[['none','없음','—',1],['glasses','동글 안경','👓',2],['stars','스타 안경','⭐',4]]},
-    neck: {label:'05 · 목 장식',items:[['none','없음','—',1],['knot','중국 매듭 中国结','🧧',1],['bow','나비넥타이','🎀',2],['scarf','목도리','🧣',3],['medal','성장 메달','🏅',6]]},
-    back:{label:'06 · 날개와 망토',items:[['none','없음','—',1],['wings','요정 날개','🦋',4],['cape','탐험 망토','🦸',6],['sparkle','반짝 오라','✨',9]]},
-    charm:{label:'07 · 성장 선물',items:[['none','없음','—',1],['routegift','성장길 보석','💎',10]]},
-    scene: {label:'08 · 친구의 정원',items:[['meadow','우리 숲','🌿',1],['sunset','노을 정원','🌅',2],['night','별빛 정원','🌙',4],['blossom','벚꽃 산책길','🌸',5],['rainbow','무지개 정원','🌈',7],['beach','햇살 바닷가','🏖️',8],['snow','눈 내리는 숲','❄️',10],['bamboo','판다의 대나무 숲','🎋',12],['chinese','중국 정원','🏯',14],['lantern','등불 축제','🏮',16],['skyisland','구름 위 하늘섬','☁️',18],['galaxy','은하수 정원','🌌',20]]}
+    head: {label:'03 · 머리 장식',items:[['none','없음','—',1],['ribbon','리본','',1],['flower','꽃','',2],['tigerhat','호랑이 모자 虎头帽','',1],['cap','모자','',3],['crown','왕관','',5],['wizard','마법 모자','',8]]},
+    face: {label:'04 · 얼굴 장식',items:[['none','없음','—',1],['glasses','동글 안경','',2],['stars','스타 안경','',4]]},
+    neck: {label:'05 · 목 장식',items:[['none','없음','—',1],['knot','중국 매듭 中国结','',1],['bow','나비넥타이','',2],['scarf','목도리','',3],['medal','성장 메달','',6]]},
+    back:{label:'06 · 날개와 망토',items:[['none','없음','—',1],['wings','요정 날개','',4],['cape','탐험 망토','',6],['sparkle','반짝 오라','',9]]},
+    charm:{label:'07 · 성장 선물',items:[['none','없음','—',1],['routegift','성장길 보석','',10]]},
+    scene: {label:'08 · 친구의 정원',items:[['meadow','우리 숲','',1],['sunset','노을 정원','',2],['night','별빛 정원','',4],['blossom','벚꽃 산책길','',5],['rainbow','무지개 정원','',7],['beach','햇살 바닷가','',8],['snow','눈 내리는 숲','',10],['bamboo','판다의 대나무 숲','',12],['chinese','중국 정원','',14],['lantern','등불 축제','',16],['skyisland','구름 위 하늘섬','',18],['galaxy','은하수 정원','',20]]}
   };
   // Original vector artwork shares the plants' soft outlines and muted palette.
   const FOREST_ACCESSORIES=[{"forest": 1, "slot": "head", "id": "sunhat", "name": "소풍 밀짚모자", "level": 2, "art": "<path d=\"M24 59L30 26Q50 15 70 26L77 59Z\" fill=\"#e5c18b\"/><ellipse cx=\"50\" cy=\"64\" rx=\"44\" ry=\"13\" fill=\"#efd4a5\"/><path d=\"M28 49Q50 57 73 49\" stroke=\"#be8068\" stroke-width=\"9\"/>"}, {"forest": 1, "slot": "head", "id": "peachribbon", "name": "살구꽃 리본", "level": 4, "art": "<path d=\"M45 45L10 20V76L45 55M55 45L90 20V76L55 55\" fill=\"#e5ab95\"/><g fill=\"#fff0d1\"><circle cx=\"48\" cy=\"38\" r=\"9\"/><circle cx=\"60\" cy=\"48\" r=\"9\"/><circle cx=\"48\" cy=\"58\" r=\"9\"/><circle cx=\"39\" cy=\"48\" r=\"9\"/></g><circle cx=\"49\" cy=\"48\" r=\"7\" fill=\"#d7a45e\"/>"}, {"forest": 1, "slot": "face", "id": "sunglasses", "name": "노을 선글라스", "level": 3, "art": "<path d=\"M5 36H43L39 65Q25 77 10 63ZM57 36H95L90 63Q75 77 61 65Z\" fill=\"#b88a77\"/><path d=\"M43 43H57M15 43H31M66 43H83\" stroke=\"#f5ddaf\" stroke-width=\"4\"/>"}, {"forest": 1, "slot": "face", "id": "freckles", "name": "햇살 주근깨", "level": 2, "art": "<g fill=\"#c68362\" stroke=\"none\"><circle cx=\"13\" cy=\"53\" r=\"3\"/><circle cx=\"24\" cy=\"47\" r=\"3\"/><circle cx=\"32\" cy=\"57\" r=\"3\"/><circle cx=\"68\" cy=\"57\" r=\"3\"/><circle cx=\"76\" cy=\"47\" r=\"3\"/><circle cx=\"87\" cy=\"53\" r=\"3\"/></g>"}, {"forest": 1, "slot": "neck", "id": "picnicscarf", "name": "소풍 체크 스카프", "level": 4, "art": "<path d=\"M10 26Q50 41 90 26L50 83Z\" fill=\"#deaa86\"/><path d=\"M24 39L62 70M42 36L75 54M28 60L56 35M43 76L80 39\" stroke=\"#fff0d3\" stroke-width=\"5\"/>"}, {"forest": 1, "slot": "neck", "id": "sunpendant", "name": "햇살 목걸이", "level": 5, "art": "<path d=\"M15 15Q50 69 85 15\" fill=\"none\" stroke=\"#bc975b\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"63\" r=\"18\" fill=\"#efd087\"/><path d=\"M50 35V28M50 91V84M22 63H15M85 63H78M30 43L25 38M70 83L75 88\" stroke=\"#d6a155\" stroke-width=\"4\"/>"}, {"forest": 1, "slot": "back", "id": "picnicpack", "name": "도토리 소풍 가방", "level": 6, "art": "<path d=\"M33 28V16H67V28\" fill=\"none\" stroke-width=\"5\"/><rect x=\"19\" y=\"26\" width=\"62\" height=\"66\" rx=\"16\" fill=\"#c19570\"/><rect x=\"30\" y=\"56\" width=\"40\" height=\"27\" rx=\"6\" fill=\"#ebc7a0\"/><path d=\"M20 44H80M50 40V51\" stroke=\"#8c7056\" stroke-width=\"4\"/>"}, {"forest": 1, "slot": "back", "id": "butterfly", "name": "살구 나비 날개", "level": 8, "art": "<path d=\"M48 55Q2 3 5 44Q9 68 35 62Q5 90 30 93Q48 87 50 60M52 55Q98 3 95 44Q91 68 65 62Q95 90 70 93Q52 87 50 60\" fill=\"#edc4a6\" stroke=\"#be9278\"/><path d=\"M14 35L44 58M86 35L56 58\" stroke=\"#fff1d9\" stroke-width=\"4\"/>"}, {"forest": 1, "slot": "charm", "id": "peachcharm", "name": "살구 열매 장식", "level": 7, "art": "<path d=\"M50 27Q17 8 16 47Q21 74 50 88Q79 74 84 47Q83 8 50 27Z\" fill=\"#e4a38c\"/><path d=\"M50 27Q39 53 50 88\" fill=\"none\" stroke=\"#c78570\"/><path d=\"M50 26Q57 2 80 8Q77 26 50 26\" fill=\"#adb37a\"/>"}, {"forest": 1, "slot": "charm", "id": "windmill", "name": "노을 바람개비", "level": 9, "art": "<path d=\"M50 47V94\" stroke-width=\"5\"/><path d=\"M50 48L15 15H50ZM50 48L83 15V48ZM50 48L83 81H50ZM50 48L17 81V48Z\" fill=\"#dca788\"/><path d=\"M50 48L15 15L15 48ZM50 48L83 81L83 48Z\" fill=\"#efd6aa\"/><circle cx=\"50\" cy=\"48\" r=\"6\" fill=\"#b98966\"/>"}, {"forest": 2, "slot": "head", "id": "mooncrown", "name": "초승달 왕관", "level": 2, "art": "<path d=\"M16 74L10 41 33 53 50 29 68 53 90 41 84 74Z\" fill=\"#b7a5ce\"/><path d=\"M58 7A17 17 0 1 0 65 35A14 14 0 0 1 58 7\" fill=\"#f3dfa7\"/>"}, {"forest": 2, "slot": "head", "id": "astralhat", "name": "별빛 탐험 모자", "level": 5, "art": "<path d=\"M25 75L46 8 76 75Z\" fill=\"#9182b3\"/><ellipse cx=\"50\" cy=\"79\" rx=\"42\" ry=\"10\" fill=\"#73638f\"/><path d=\"M47 32l4 9 10 2-8 6 2 11-8-5-9 5 2-11-8-6 11-2Z\" fill=\"#efdca5\"/>"}, {"forest": 2, "slot": "face", "id": "moonglasses", "name": "달빛 동그란 안경", "level": 3, "art": "<g fill=\"#d7d3ee\" fill-opacity=\".5\" stroke=\"#8a77a3\" stroke-width=\"4\"><circle cx=\"27\" cy=\"51\" r=\"21\"/><circle cx=\"73\" cy=\"51\" r=\"21\"/></g><path d=\"M48 48H52M14 46L23 39M60 46L70 38\" stroke=\"#fbefd0\" stroke-width=\"3\"/>"}, {"forest": 2, "slot": "face", "id": "starcheeks", "name": "별빛 볼장식", "level": 2, "art": "<path d=\"M20 36l4 10 11 2-8 7 2 11-9-6-10 6 3-11-9-7 12-2ZM80 36l4 10 11 2-8 7 2 11-9-6-10 6 3-11-9-7 12-2Z\" fill=\"#d7bddb\" stroke=\"#a58ab4\"/>"}, {"forest": 2, "slot": "neck", "id": "nightsscarf", "name": "밤하늘 스카프", "level": 4, "art": "<path d=\"M12 25Q50 41 88 25V49L63 55 73 91 52 91 43 57 12 49Z\" fill=\"#9380b2\"/><g fill=\"#efe0b4\"><circle cx=\"30\" cy=\"40\" r=\"3\"/><circle cx=\"60\" cy=\"41\" r=\"3\"/><circle cx=\"60\" cy=\"74\" r=\"3\"/></g>"}, {"forest": 2, "slot": "neck", "id": "moonpendant", "name": "달조각 목걸이", "level": 6, "art": "<path d=\"M16 13Q50 70 84 13\" fill=\"none\" stroke=\"#ada0bc\" stroke-width=\"4\"/><path d=\"M57 43A22 22 0 1 0 69 77A19 19 0 0 1 57 43\" fill=\"#f0deb0\"/>"}, {"forest": 2, "slot": "back", "id": "nightcape", "name": "별지기 망토", "level": 7, "art": "<path d=\"M33 12H67L92 87Q73 79 52 93Q29 79 8 87Z\" fill=\"#8876a5\"/><path d=\"M35 17Q50 30 65 17\" stroke=\"#d9c69e\" stroke-width=\"5\"/><g fill=\"#ead7b3\"><circle cx=\"33\" cy=\"54\" r=\"3\"/><circle cx=\"67\" cy=\"66\" r=\"3\"/><path d=\"M50 37l3 7 8 2-6 5 1 8-6-4-7 4 2-8-6-5 8-2Z\"/></g>"}, {"forest": 2, "slot": "back", "id": "aurorawings", "name": "오로라 날개", "level": 9, "art": "<path d=\"M49 58Q4 5 8 37L22 66 8 84Q37 92 49 58M51 58Q96 5 92 37L78 66 92 84Q63 92 51 58\" fill=\"#b8b4d9\"/><path d=\"M16 31L43 61 20 81M84 31L57 61 80 81\" stroke=\"#d5e3dd\" stroke-width=\"6\" fill=\"none\"/>"}, {"forest": 2, "slot": "charm", "id": "starlantern", "name": "별빛 랜턴", "level": 8, "art": "<path d=\"M37 25V15Q50 1 63 15V25\" fill=\"none\" stroke-width=\"4\"/><path d=\"M24 29H76L69 85H31Z\" fill=\"#b9a6c9\"/><path d=\"M36 39H64V73H36Z\" fill=\"#f4ddb0\"/><path d=\"M22 28H78M27 86H73\" stroke=\"#877492\" stroke-width=\"6\"/>"}, {"forest": 2, "slot": "charm", "id": "comet", "name": "꼬마 혜성", "level": 10, "art": "<path d=\"M20 70L83 9 70 56 91 31 66 83Z\" fill=\"#c1b2d9\"/><path d=\"M31 65L70 29M40 76L77 50\" stroke=\"#e6d8ed\" stroke-width=\"4\"/><circle cx=\"27\" cy=\"74\" r=\"19\" fill=\"#f1dba9\"/>"}];
@@ -1258,7 +1258,7 @@
     const name=growthName(profile.look.pet,profile.routes,profile.level);
     $('characterName').textContent=profile.look.name||name;$('characterMessage').textContent=profile.look.name?name:profile.level<3?'작은 씨앗에서 시작하는 나의 이야기':'매일 배우며 조금씩 자라고 있어요.';
     const current=profile.level===1?0:profile.level===2?1:!profile.family?1:profile.level<4?2:profile.level<10?3:profile.level<15?4:profile.level<20?5:6;
-    document.querySelector('.growth-path').innerHTML=[['🫘','씨앗 · 1'],['🌱','새싹 · 2'],['🔀','선택 · 3'],['🌿','성장 · 4~9'],['✨','진화 · 10'],['🌗','갈래 · 15'],['👑','최종 · 20']].map(([icon,label],i)=>`<span class="${i<=current?'active':''}">${icon}<small>${label}</small></span>`).join('');
+    document.querySelector('.growth-path').innerHTML=[['','씨앗 · 1'],['','새싹 · 2'],['','선택 · 3'],['','성장 · 4~9'],['','진화 · 10'],['','갈래 · 15'],['','최종 · 20']].map(([icon,label],i)=>`<span class="${i<=current?'active':''}">${icon}<small>${label}</small></span>`).join('');
     renderLook($('mascot'),$('homeHabitat'),profile.look);renderUnlockHint();renderForestTabs();renderCare();
   }
   const gardenBusy=()=>!!state&&['basic','bonus','feedback'].includes(state.phase);
@@ -1280,7 +1280,7 @@
     $('waterBar').value=moisture;$('waterBar').setAttribute('aria-valuetext',`수분 ${moisture}%`);
     $('waterState').textContent=hours>=48?'목이 말라요':hours>=24?'물을 주면 좋아요':'촉촉해요';
     $('carePanel').dataset.dry=String(hours>=48);
-    {const t=$('tankState');if(t){t.hidden=!g.tankCap;t.textContent=g.tankCap?`물통 ${'💧'.repeat(g.tank)}${'○'.repeat(g.tankCap-g.tank)}`:'';t.setAttribute('aria-label',`물통 ${g.tank}/${g.tankCap}`);}}
+    {const t=$('tankState');if(t){t.hidden=!g.tankCap;t.textContent=g.tankCap?`물통 ${''.repeat(g.tank)}${'○'.repeat(g.tankCap-g.tank)}`:'';t.setAttribute('aria-label',`물통 ${g.tank}/${g.tankCap}`);}}
     $('waterPlant').disabled=gardenBusy();$('openShop').disabled=gardenBusy();
     // 물뿌리개: 한 판을 모두 맞히면 가득 차요. 틀렸다면 틀린 단어를 다시 풀어 다 맞혀야 가득 차요.
     const retry=g.retry.length,full=g.canFull,fill=full?1:g.can||0;
@@ -1318,7 +1318,7 @@
     let fromTank=false;if(g.tank>0){g.tank--;g.canFull=true;g.can=1;fromTank=true;}
     save();renderCare();
     playCareAnimation('water');
-    setTimeout(()=>friendSay('好舒服！下一轮答对的时候多得养分哦！',`촉촉해졌어! 다음 한 판은 정답마다 양분 +1이야 💧${fromTank?` 물통에서 물뿌리개를 다시 채웠어 (물통 ${g.tank}/${g.tankCap})`:''}`),2600);
+    setTimeout(()=>friendSay('好舒服！下一轮答对的时候多得养分哦！',`촉촉해졌어! 다음 한 판은 정답마다 양분 +1이야 ${fromTank?` 물통에서 물뿌리개를 다시 채웠어 (물통 ${g.tank}/${g.tankCap})`:''}`),2600);
     forestAudio.effect('dress');
   }
   function renderShop(){
@@ -1492,7 +1492,7 @@
       const finals=document.createElement('div');finals.className='growth-journey-grid';
       for(const route of info.routes){const reached=profile.level>=10&&chosen?.id===route.id;const el=node(picked,route.id,10,reached?route.final:route.name,reached,reached&&profile.level<11,null);if(!reached&&chosen)el.classList.add('not-taken');finals.append(el);}
       journey.append(finals);
-      if(MAX_LEVEL<=10){const lock=document.createElement('div');lock.className='growth-trial-lock';lock.innerHTML='<strong>🔒 Lv.11 ~ 20은 수강생판에서 열려요</strong><span>Lv.15 신기한 식물 · Lv.20 고대·전설의 식물로 변신하는 길이 기다리고 있어요.</span>';journey.append(link(false),lock);}
+      if(MAX_LEVEL<=10){const lock=document.createElement('div');lock.className='growth-trial-lock';lock.innerHTML='<strong> Lv.11 ~ 20은 수강생판에서 열려요</strong><span>Lv.15 신기한 식물 · Lv.20 고대·전설의 식물로 변신하는 길이 기다리고 있어요.</span>';journey.append(link(false),lock);}
       else{
       // Lv.11 ~ 20: 무르익는 길 → Lv.15 신기한 식물(두 갈래) → 신비한 길 → Lv.20 고대·전설의 식물
       const lv=profile.level,br=branchFor(picked,profile.routes,profile.branches);
@@ -1609,7 +1609,7 @@
     const avatar=$('mascot').cloneNode(true);avatar.id='previewAvatar';avatar.classList.remove('friend-held','friend-falling','friend-landed');avatar.style.translate='';avatar.removeAttribute('role');avatar.removeAttribute('tabindex');avatar.removeAttribute('aria-label');const ground=document.createElement('div');ground.className='ground';$('previewHabitat').replaceChildren(avatar,ground);setupDragging(avatar);
     $('petName').value=draftLook.name;$('closetLevel').textContent=`LV. ${profile.level}`;$('closetOptions').replaceChildren();
     // 위쪽 탭을 눌러 한 가지 꾸미기만 보여 줘요. (스크롤 없이 고르기)
-    const TAB_ICON={color:'🎨',head:'🎀',face:'👓',neck:'🧣',back:'🪽',charm:'✨',scene:'🏞️'};
+    const TAB_ICON={color:'',head:'',face:'',neck:'',back:'',charm:'',scene:''};
     const tabbar=document.createElement('div');tabbar.className='closet-tabbar';
     const tabs=document.createElement('div');tabs.className='closet-tabs';tabs.setAttribute('role','tablist');
     const arrow=(dir)=>{const a=document.createElement('button');a.type='button';a.className='tab-arrow '+(dir<0?'left':'right');a.textContent=dir<0?'‹':'›';a.setAttribute('aria-label',dir<0?'앞 탭 보기':'다음 탭 보기');a.onclick=()=>tabs.scrollBy({left:dir*170,behavior:'smooth'});return a;};
@@ -1926,8 +1926,8 @@
   }
   // Edit these messages to change the free edition's promotional popups.
   const PROMOTIONS={
-    start:{title:'덩어리로 익히면 중국어가 툭! 🌟',body:'진담중국어는 단어를 따로 외우지 않고 덩어리로 익혀요. 머릿속에만 남지 않고 내 말로 나오도록!',note:'진심을 담은 중국어 · 진담중국어',button:'학습 시작하기'},
-    finish:{title:'🎉 오늘의 덩어리 훈련 끝!',body:'내일도 덩어리숲에서 만나요 🌱',note:'',button:'닫기',event:true}
+    start:{title:'덩어리로 익히면 중국어가 툭!',body:'진담중국어는 단어를 따로 외우지 않고 덩어리로 익혀요. 머릿속에만 남지 않고 내 말로 나오도록!',note:'진심을 담은 중국어 · 진담중국어',button:'학습 시작하기'},
+    finish:{title:'오늘의 덩어리 훈련 끝!',body:'내일도 덩어리숲에서 만나요',note:'',button:'닫기',event:true}
   };
   let promotionDone=null,promotionRemaining=0,promotionClock=null,promotionLast=0;
   function updatePromotionTimer(){
@@ -2037,7 +2037,7 @@
     if(wrong.length!==3) {finish();$('resultSubtitle').textContent='서로 다른 보기가 부족해 종료했어요. data.js 내용을 확인해 주세요.';return;}
     state.options=shuffle([e,...wrong]);
     $('quitBtn').hidden=state.kind==='refill';
-    $('gameMode').textContent=state.kind==='refill'?'💧 틀린 문제 다시 풀기':state.mode==='practice'?'☘ 틀린 단어 연습':(state.easy?'🌱 쉬운 모드':'🔥 어려운 모드')+(state.ginseng?' · 🌱산삼 2배':'')+(state.moist?' · 💧촉촉 +1':'');
+    $('gameMode').textContent=state.kind==='refill'?' 틀린 문제 다시 풀기':state.mode==='practice'?'틀린 단어 연습':(state.easy?'쉬운 모드':'어려운 모드')+(state.ginseng?' · 산삼 2배':'')+(state.moist?' · 촉촉 +1':'');
     $('questionNumber').textContent=`${state.index+1} / ${state.queue.length} 단어`;
     $('roundProgress').max=state.queue.length;$('roundProgress').value=state.index;
     $('sessionXp').textContent=state.mode==='practice'?'양분·코인 없음':`${state.netXP>=0?'+':''}${state.netXP} 양분 · ${state.earnedCoins} 코인`;
@@ -2064,8 +2064,8 @@
     });
     let pyBtn=$('optionPinyin');
     if(!pyBtn){pyBtn=document.createElement('button');pyBtn.type='button';pyBtn.id='optionPinyin';pyBtn.className='option-pinyin';$('answers').before(pyBtn);
-      pyBtn.onclick=()=>{const show=pyBtn.getAttribute('aria-pressed')!=='true';pyBtn.setAttribute('aria-pressed',String(show));pyBtn.textContent=show?'병음 숨기기':'👀 보기 병음 보기';$('answers').querySelectorAll('.answer-py').forEach(el=>el.hidden=!show);};}
-    pyBtn.hidden=!(hanziOptions&&!state.easy);pyBtn.setAttribute('aria-pressed','false');pyBtn.textContent='👀 보기 병음 보기';pyBtn.disabled=false;
+      pyBtn.onclick=()=>{const show=pyBtn.getAttribute('aria-pressed')!=='true';pyBtn.setAttribute('aria-pressed',String(show));pyBtn.textContent=show?'병음 숨기기':' 보기 병음 보기';$('answers').querySelectorAll('.answer-py').forEach(el=>el.hidden=!show);};}
+    pyBtn.hidden=!(hanziOptions&&!state.easy);pyBtn.setAttribute('aria-pressed','false');pyBtn.textContent=' 보기 병음 보기';pyBtn.disabled=false;
     $('timerBar').hidden=state.mode==='practice';$('timerText').classList.remove('urgent');
     if(state.mode==='practice'){$('timerText').textContent='시간제한 없음';}
     else {
@@ -2156,7 +2156,7 @@
     // Let the colours on the quiz register before the answer card covers them.
     const current=state;clearTimeout(revealTimer);
     revealTimer=setTimeout(()=>{if(state!==current||state.phase!=='feedback'||$('feedback').open)return;$('feedback').showModal();$('continueBtn').focus();
-      // 맞혀도 틀려도 정답 카드가 뜨는 순간 그 단어 발음을 자동으로 들려줘요. (🔊 버튼으로 다시 듣기)
+      // 맞혀도 틀려도 정답 카드가 뜨는 순간 그 단어 발음을 자동으로 들려줘요. ( 버튼으로 다시 듣기)
       speak(current.entry);},correct?450:950);
   }
   function advance(skip=false) {
@@ -2189,11 +2189,11 @@
       canLine=g.canFull?'물뿌리개는 가득! 틀린 문제를 먼저 다시 풀어요':'틀린 문제를 다시 풀면 가득 차요';save();
     }else if(played&&finished){
       if(state.kind==='refill')g.retry=[];
-      if(!g.canFull){g.canFull=true;g.can=1;canLine='가득 찼어요! 로비에서 물을 주세요 💧';}
+      if(!g.canFull){g.canFull=true;g.can=1;canLine='가득 찼어요! 로비에서 물을 주세요 ';}
       else if(g.tank<g.tankCap){g.tank++;state.tankAdded=true;canLine=`물통에 물을 모았어요! (물통 ${g.tank}/${g.tankCap})`;}
-      else canLine=g.tankCap?'물뿌리개와 물통이 모두 가득 찼어요 💧':'물뿌리개가 가득! 상점에서 물통을 사면 남는 물을 모아 둘 수 있어요';
+      else canLine=g.tankCap?'물뿌리개와 물통이 모두 가득 찼어요 ':'물뿌리개가 가득! 상점에서 물통을 사면 남는 물을 모아 둘 수 있어요';
       save();
-    }else if(g.canFull)canLine='가득 찼어요! 로비에서 물을 주세요 💧';
+    }else if(g.canFull)canLine='가득 찼어요! 로비에서 물을 주세요 ';
     state.canJustFilled=g.canFull&&before<1;
     const rc=$('resultCan');rc.hidden=!canLine;$('resultCanText').textContent=canLine;rc.classList.toggle('full',g.canFull);
     rc.style.setProperty('--from',String(before));rc.style.setProperty('--to',String(g.canFull?1:g.can||0));rc.classList.remove('animate');void rc.offsetWidth;rc.classList.add('animate');
@@ -2205,8 +2205,8 @@
     $('resultMemory').replaceChildren();
     const lines=[];
     if(state.reviews)lines.push(['↺',`복습 단어 ${state.reviews}개를 다시 만났어요.`]);
-    if(backSoon)lines.push(['📌',`틀린 단어 ${backSoon}개는 다음 판에 먼저 나와요.`]);
-    else if(state.answered)lines.push(['🌱','맞힌 단어는 며칠 뒤 복습으로 다시 만나요.']);
+    if(backSoon)lines.push(['',`틀린 단어 ${backSoon}개는 다음 판에 먼저 나와요.`]);
+    else if(state.answered)lines.push(['','맞힌 단어는 며칠 뒤 복습으로 다시 만나요.']);
     lines.forEach(([icon,text])=>{const p=document.createElement('p');const i=document.createElement('span');i.textContent=icon;i.setAttribute('aria-hidden','true');p.append(i,document.createTextNode(text));$('resultMemory').append(p);});
     $('resultAccuracy').textContent=`${state.answered?Math.round(state.correct/state.answered*100):0}%`;
     $('resultXp').textContent=state.mode==='practice'?'없음':`${state.netXP>=0?'+':''}${state.netXP}`;
@@ -2216,13 +2216,13 @@
       const row=document.createElement('div');row.className='review-item';
       const copy=document.createElement('div'),zh=document.createElement('strong'),py=document.createElement('small'),ko=document.createElement('small');
       zh.textContent=entry.hanzi;zh.lang='zh-CN';py.textContent=entry.pinyin;ko.textContent=`${entry.bonus?'보너스 · ':''}${entry.meaning}`;copy.append(zh,py,ko);
-      const btn=document.createElement('button');btn.className='secondary';btn.textContent='🔊';btn.setAttribute('aria-label',`${entry.hanzi} 발음 듣기`);btn.onclick=()=>speak(entry);row.append(copy,btn);$('reviewList').append(row);
+      const btn=document.createElement('button');btn.className='secondary';btn.textContent='';btn.setAttribute('aria-label',`${entry.hanzi} 발음 듣기`);btn.onclick=()=>speak(entry);row.append(copy,btn);$('reviewList').append(row);
     });
     if(!state.mistakes.size){const p=document.createElement('p');p.className='subtle';p.textContent=state.answered?'모두 잘했어요! 다음 모험에서 만나요.':'아직 푼 문제가 없어요.';$('reviewList').append(p);}
     // 틀린 문제가 남아 있으면 '돌아가기' 없이 다시 풀기만 할 수 있어요.
     const mustReview=g.retry.length>0;
     $('reviewBtn').hidden=!mustReview;$('homeBtn').hidden=mustReview;
-    $('reviewBtn').textContent=g.canFull?`📌 틀린 문제 ${g.retry.length}개 다시 풀기`:`💧 틀린 문제 ${g.retry.length}개 다시 풀고 물 채우기`;
+    $('reviewBtn').textContent=g.canFull?`틀린 문제 ${g.retry.length}개 다시 풀기`:` 틀린 문제 ${g.retry.length}개 다시 풀고 물 채우기`;
     (mustReview?$('reviewBtn'):$('homeBtn')).focus({preventScroll:true});
     const evolve=()=>{if(celebrate){state.growthEventPlayed=true;showEvolution();}};
     showPromotion('finish',()=>{if(state.perfectXP)showPerfect(evolve);else evolve();});
@@ -2410,15 +2410,15 @@
   let tipBag=[],chatCount=0;
   // 체험판: 친구가 진담중국어 홍보 말풍선을 틈틈이 들려줘요. (문구는 여기서 바꿀 수 있어요)
   const PROMO_PHRASES=[
-    ['你最棒！','진담중국어 최고! 👍'],
-    ['我们一起学中文吧！','중국어는 진담중국어와 함께! 🌱'],
-    ['一块一块地说，就说出来了！','덩어리로 익히면 중국어가 툭! 🌟'],
-    ['还有很多单词在等你！','HSK 4·5급 단어 30%는 🔒 수강생 전용이야. 진담중국어에서 모두 열어 보자!'],
+    ['你最棒！','진담중국어 최고!'],
+    ['我们一起学中文吧！','중국어는 진담중국어와 함께!'],
+    ['一块一块地说，就说出来了！','덩어리로 익히면 중국어가 툭!'],
+    ['还有很多单词在等你！','HSK 4·5급 단어 30%는  수강생 전용이야. 진담중국어에서 모두 열어 보자!'],
     ['我想长成传说中的植物！','진담중국어 수강생판에서는 Lv.20 전설의 식물까지 자랄 수 있어!'],
     ['搭配词一起记，记得更久！','짝꿍어휘로 묶어 익히면 오래 기억나! 진담중국어 짝꿍어휘 훈련'],
     ['用学过的词说我的句子！','배운 덩어리로 나만의 문장 만들기! 진담중국어에서 해 보자'],
-    ['一秒就能回答！','질문을 보고 1초 만에 툭! 진담중국어 1초 반응 훈련 ⚡'],
-    ['真心学中文！','진심을 담은 중국어, 진담중국어 💚'],
+    ['一秒就能回答！','질문을 보고 1초 만에 툭! 진담중국어 1초 반응 훈련'],
+    ['真心学中文！','진심을 담은 중국어, 진담중국어'],
     ['跟老师一起说中文吧！','진담쌤이랑 함께하면 중국어가 내 말로 나와!']
   ];
   let promoBag=[],promoIdle=23;
@@ -2593,8 +2593,8 @@
     const pool=sectionWords(level),count=pool.length,inSection=sectionOf(level)!=='all';
     if(levelState[level]==='failed'){$('wordCount').textContent='단어 파일을 불러오지 못했어요';$('startBtn').disabled=true;$('ruleBox').textContent=`data/hsk${level}.js 파일을 불러오지 못했어요. 인터넷 연결과 파일 위치를 확인해 주세요.`;return;}
     const due=pool.filter(w=>isDue(memoryOf(w))).length,fresh=pool.filter(w=>!memoryOf(w)).length;
-    $('wordCount').textContent=count?(inSection?`${sectionLabel(level)} · `:'')+`${count}개의 단어`+(due?` · 복습 ${due}`:'')+(fresh<count?` · 새 단어 ${fresh}`:'')+(!inSection&&lockedCount(level)?` · 🔒 ${lockedCount(level)}개 수강생 전용`:''):'어휘 준비 중';$('startBtn').disabled=count<4;
-    if(lockedCount(level)&&lockNoticeShown!==level){lockNoticeShown=level;friendSay(`${level}级有些单词被锁住了！`,`HSK ${level}급 단어 30%는 🔒 수강생 전용이야! 진담중국어 수강생판에서는 모든 단어를 만날 수 있어.`);}
+    $('wordCount').textContent=count?(inSection?`${sectionLabel(level)} · `:'')+`${count}개의 단어`+(due?` · 복습 ${due}`:'')+(fresh<count?` · 새 단어 ${fresh}`:'')+(!inSection&&lockedCount(level)?` ·  ${lockedCount(level)}개 수강생 전용`:''):'어휘 준비 중';$('startBtn').disabled=count<4;
+    if(lockedCount(level)&&lockNoticeShown!==level){lockNoticeShown=level;friendSay(`${level}级有些单词被锁住了！`,`HSK ${level}급 단어 30%는  수강생 전용이야! 진담중국어 수강생판에서는 모든 단어를 만날 수 있어.`);}
     const note=$('startBtn').nextElementSibling;
     if(document.querySelector('input[name="mode"]:checked').value==='main')note.textContent=due?`복습할 단어가 먼저 섞여 나와요 (최대 절반) · 나머지는 새 단어예요.`:'기본 문제를 맞히면 짝꿍어휘 보너스에 도전할 수 있어요.';
     renderStartCard();
@@ -2606,7 +2606,7 @@
     for(let level=first;level<first+3;level++){
       const ready=DATA_LEVELS.includes(level);
       const option=document.createElement('option');option.value=String(level);option.disabled=!ready;
-      option.textContent=`HSK ${level}급${ready?(LOCK_LEVELS.includes(level)?' · 🔒30% 수강생 전용':''):' · 준비 중'}`;$('levelSelect').append(option);
+      option.textContent=`HSK ${level}급${ready?(LOCK_LEVELS.includes(level)?' · 30% 수강생 전용':''):' · 준비 중'}`;$('levelSelect').append(option);
     }
     const available=[...$('levelSelect').options].filter(o=>!o.disabled);
     $('levelSelect').value=available.find(o=>o.value===String(preferred))?.value||available[0]?.value||String(first);
@@ -2642,12 +2642,12 @@
       '‘오늘의 모험 떠나기’를 누르면 바로 시작해요. 급수·모드·문제 수는 옆의 ‘급수 설정’에서 바꿔요.'],
     ['문제 풀기',
       '두 모드 모두 한자→뜻, 뜻→한자 문제가 섞여 나와요. 쉬운 모드는 병음이 늘 보이고, 어려운 모드는 한자를 눌러야 보여요.',
-      '제한 시간은 쉬운 모드 12초, 어려운 모드 7초예요(모든 급수 같아요). 기본 문제를 맞히면 짝꿍어휘 보너스 문제가 나와요. 🔊를 누르면 발음을 들을 수 있어요.'],
-    ['🌱 양분과 코인',
+      '제한 시간은 쉬운 모드 12초, 어려운 모드 7초예요(모든 급수 같아요). 기본 문제를 맞히면 짝꿍어휘 보너스 문제가 나와요. 를 누르면 발음을 들을 수 있어요.'],
+    ['양분과 코인',
       '양분은 친구가 자라는 힘이에요. 양분이 가득 모이면 레벨이 올라요.',
       '정답을 맞히면 어려운 모드는 +5 양분·2코인, 쉬운 모드는 +3 양분·1코인. 5개 연속 정답과 한 판 전체 정답에는 보너스가 있어요. 20문제를 모두 맞히면 가장 큰 보너스(어려운 +40 양분·10코인, 쉬운 +20 양분·5코인)를 받아요.',
       '틀려도 양분은 줄지 않아요. 틀린 단어는 다음 판에 먼저, 맞힌 단어는 며칠 뒤 복습으로 다시 나와요.'],
-    ['💧 물주기',
+    [' 물주기',
       '한 판을 모두 맞히면 물뿌리개가 가득 차요. 틀린 단어·짝꿍어휘가 있으면 꼭 다시 풀어야 해요. 다 맞히면 물뿌리개가 가득 차고 새 모험을 떠날 수 있어요.',
       '가득 차면 물주기 버튼으로 물을 줘요. 물을 준 다음 한 판은 정답마다 양분 +1(촉촉 보너스)! 수분이 90% 이상이면 물을 아껴 둬요.',
       '상점에서 물통 칸을 사면 남는 물을 모아 둘 수 있어요. 수분이 25% 이하로 떨어지면 하루 한 번 비상 물(50코인)을 살 수 있어요.',
@@ -2659,9 +2659,9 @@
       '코인으로 상점에서 비료와 돌봄 도구를 사고, 바구니에서 사용해요. 햇살·든든·반짝 비료는 양분을, 알뜰·황금 비료는 코인을 더 모아 줘요.',
       '비·찬바람·더위·벌레가 오면 친구가 도움을 요청해요. 우산·난로·부채·감기약·살충제로 돌봐 주세요. 그냥 두면 양분이 조금 줄어요.',
       '돌봄 도구에는 내구도 막대가 있어요. 날씨를 한 번 막을 때마다 한 칸씩 줄고, 다 닳으면 친구가 알려 줘요. 날씨가 끝나면 우산·난로는 알아서 정리돼요. 고급 도구는 날씨가 오면 알아서 작동해요. 도구는 한 번만 사고, 다 닳으면 상점에서 싸게 수리해요(무당벌레 친구는 다시 사요). 도라지는 감기를 낫게 하고 한동안 막아 주고, 산삼은 다음 한 판의 정답 양분을 2배로 해 줘요.',
-      '🐾 상점에서 펫(두더지·개구리·장수풍뎅이·나비·아기 판다·고슴도치·다람쥐)을 500코인에 데려와요. 펫마다 능력이 있고, 쓰다듬고 함께 공부하면 친밀도 하트가 쌓여요. 펫 도감에서 이름을 지어 주고, 모든 펫을 만나면 색깔도 바꿀 수 있어요.',
+      '상점에서 펫(두더지·개구리·장수풍뎅이·나비·아기 판다·고슴도치·다람쥐)을 500코인에 데려와요. 펫마다 능력이 있고, 쓰다듬고 함께 공부하면 친밀도 하트가 쌓여요. 펫 도감에서 이름을 지어 주고, 모든 펫을 만나면 색깔도 바꿀 수 있어요.',
       '기록은 이 브라우저에 저장돼요. 기기를 바꿀 때는 설정 › 기록 옮기기를 써요.'],
-    ['믿고 공부할 수 있는 HSK 단어예요 🌱',
+    ['믿고 공부할 수 있는 HSK 단어예요',
       '게임 속 HSK 단어와 급수는 중국 교육부 산하 중외언어교류협력센터(中外语言交流合作中心)의 《HSK考试大纲(HSK 시험대강)》 어휘 목록을 기준으로 했어요.',
       '《HSK考试大纲》은 HSK 시험에서 요구하는 어휘와 학습 범위를 확인할 수 있는 공식 기준 자료예요. 그래서 덩어리숲에서도 이 자료를 기준으로 단어를 정리했어요.',
       '여기에 단어를 외우는 데서 끝나지 않고 실제로 말할 때 함께 쓸 수 있도록 ‘짝꿍어휘’는 진담중국어가 직접 구성했어요.']
@@ -2669,7 +2669,7 @@
   if(!STUDENT_BG)GUIDE_PAGES.push(['체험판 안내',
     '체험판은 친구가 Lv.10까지 자라고, 성장 계열은 마음꽃·마음송이 중에서 골라요.',
     '한 판을 마치면 진담중국어 소식이 5초 동안 나와요. 더 많은 식물과 Lv.20 전설의 식물은 수강생판에서 만나요.',
-    '🔒 HSK 4·5급 단어의 30%는 수강생판 전용이에요. 진담중국어 수강생이 되면 모든 단어가 열려요.']);
+    ' HSK 4·5급 단어의 30%는 수강생판 전용이에요. 진담중국어 수강생이 되면 모든 단어가 열려요.']);
   let guidePage=0;
   function renderGuide(){
     const page=GUIDE_PAGES[guidePage];$('guideTitle').textContent=page[0];$('guideCopy').replaceChildren();
@@ -2743,7 +2743,7 @@
     const src=guideSourceNode||(guideSourceNode=$('guideSource'));
     if(guideStep===1){if(src)list.append(src);}
     else GUIDE_PAGES.filter(p=>!/HSK 단어/.test(p[0])).forEach(([title,...lines])=>{const sec=document.createElement('section');sec.className='guide-card';const h=document.createElement('h3');h.textContent=title;sec.append(h);lines.forEach(l=>{const p=document.createElement('p');p.textContent=l;sec.append(p);});list.append(sec);});
-    $('guideDialogTitle').textContent=guideStep===1?'🌱 덩어리숲 단어 이야기':'🌱 게임 방법 안내';
+    $('guideDialogTitle').textContent=guideStep===1?'덩어리숲 단어 이야기':'게임 방법 안내';
     $('guidePager').textContent=`${guideStep} / 2`;
     $('guideBack').hidden=guideStep===1;
     $('guideOk').textContent=guideStep===1?'다음: 게임 방법 보기 →':'확인';
@@ -2769,9 +2769,9 @@
   // 상점: 분류 탭(비료 · 돌봄 도구 · 약) → 그 안의 상품 고르기 → 아래에 자세히.
   // 새 상품은 카드(.shop-item)를 추가하고 SHOP_CATS의 keys에 이름만 넣으면 돼요. (목록에 없으면 '돌봄 도구'에 들어가요)
   const SHOP_CATS=[
-    {id:'fert',name:'🌱 비료',keys:['gentle','rich','lush','thrift','gold']},
-    {id:'care',name:'🧰 돌봄 도구',keys:['spray','umbrella','fan','heater']},
-    {id:'med',name:'💊 약',keys:['medicine']}
+    {id:'fert',name:'비료',keys:['gentle','rich','lush','thrift','gold']},
+    {id:'care',name:'돌봄 도구',keys:['spray','umbrella','fan','heater']},
+    {id:'med',name:'약',keys:['medicine']}
   ];
   const SHOP_NAMES={gentle:'햇살 비료',rich:'든든 비료',lush:'반짝 비료',thrift:'알뜰 비료',gold:'황금 비료',spray:'살충제',umbrella:'우산',medicine:'감기약',fan:'부채',heater:'난로'};
   const shopKeyOf=card=>card.querySelector('[data-buy]')?.dataset.buy||card.querySelector('[id^="buy-"]')?.id.slice(4)||(card.querySelector('#buySpray')?'spray':card.querySelector('#buyUmbrella')?'umbrella':'item');
@@ -2787,7 +2787,7 @@
     for(const k of cur.keys){const i=keys.indexOf(k),card=cards[i];const b=document.createElement('button');b.type='button';b.className='shop-pick';b.setAttribute('aria-selected',String(k===key));
       const art=card.querySelector('svg')?.cloneNode(true);if(art)b.append(art);
       const nm=document.createElement('strong');nm.textContent=SHOP_NAMES[k]||card.querySelector('h3')?.textContent||k;
-      const price=document.createElement('small');const m=/(\d+)\s*코인/.exec(card.querySelector('.primary')?.textContent||'');const bt=card.querySelector('.primary')?.textContent||'';price.textContent=bt.includes('보유')?'보유 중':m&&bt.includes('수리')?`🔧 ${m[1]} 코인`:m?`${m[1]} 코인`:'';
+      const price=document.createElement('small');const m=/(\d+)\s*코인/.exec(card.querySelector('.primary')?.textContent||'');const bt=card.querySelector('.primary')?.textContent||'';price.textContent=bt.includes('보유')?'보유 중':m&&bt.includes('수리')?` ${m[1]} 코인`:m?`${m[1]} 코인`:'';
       b.append(nm,price);b.onclick=()=>selectShopTab(i);picks.append(b);}
     const sel=picks.querySelector('[aria-selected="true"]');if(sel)requestAnimationFrame(()=>{const l=sel.getBoundingClientRect().left-picks.getBoundingClientRect().left+picks.scrollLeft,r=l+sel.offsetWidth;if(l<picks.scrollLeft||r>picks.scrollLeft+picks.clientWidth)picks.scrollLeft=Math.max(0,l-(picks.clientWidth-sel.offsetWidth)/2);});
   }
@@ -2978,7 +2978,7 @@
     friend.classList.toggle('world-threat',w.kind==='bug'&&!gardenBusy());
     forestAudio.setCrisis(w.kind==='bug'&&!gardenBusy()&&!document.hidden);
     stage.classList.toggle('world-raining',isRain(w.kind));
-    $('worldStatus').textContent=w.kind==='bug'&&w.rhino?'벌레가 나타났어요! 장수풍뎅이가 달려가요 💪':w.kind==='bug'&&w.ladybug?'벌레가 나타났어요! 무당벌레 친구가 날아오고 있어요 🐞':w.kind==='bug'?`벌레가 나타났어요! ${Math.ceil(w.remainingMs/1000)}초 안에 퇴치해 주세요.`:isRain(w.kind)?`${w.kind==='heavyRain'?'폭우':'가랑비'} · ${w.parasol?'큰 파라솔이 비를 막아 줘요.':w.umbrellaOn?(w.kind==='heavyRain'?'우산 안으로도 빗방울이 튀어요.':'우산으로 비를 막고 있어요.'):'우산을 씌워 주세요.'}`:w.kind==='heat'?(w.sprinkler?'무더위 · 스프링클러가 시원하게 해 줘요.':'무더위 · 친구가 땀을 흘리고 있어요.'):w.kind==='wind'?(w.hedgehog?'찬바람 · 고슴도치가 꼭 붙어서 따뜻하게 해 줘요.':w.fence?'찬바람 · 울타리가 바람을 막아 줘요.':'찬바람 · 친구가 추워서 떨고 있어요.'):'맑은 숲 · 친구가 쉬고 있어요.';
+    $('worldStatus').textContent=w.kind==='bug'&&w.rhino?'벌레가 나타났어요! 장수풍뎅이가 달려가요':w.kind==='bug'&&w.ladybug?'벌레가 나타났어요! 무당벌레 친구가 날아오고 있어요':w.kind==='bug'?`벌레가 나타났어요! ${Math.ceil(w.remainingMs/1000)}초 안에 퇴치해 주세요.`:isRain(w.kind)?`${w.kind==='heavyRain'?'폭우':'가랑비'} · ${w.parasol?'큰 파라솔이 비를 막아 줘요.':w.umbrellaOn?(w.kind==='heavyRain'?'우산 안으로도 빗방울이 튀어요.':'우산으로 비를 막고 있어요.'):'우산을 씌워 주세요.'}`:w.kind==='heat'?(w.sprinkler?'무더위 · 스프링클러가 시원하게 해 줘요.':'무더위 · 친구가 땀을 흘리고 있어요.'):w.kind==='wind'?(w.hedgehog?'찬바람 · 고슴도치가 꼭 붙어서 따뜻하게 해 줘요.':w.fence?'찬바람 · 울타리가 바람을 막아 줘요.':'찬바람 · 친구가 추워서 떨고 있어요.'):'맑은 숲 · 친구가 쉬고 있어요.';
     $('worldAction').hidden=!(w.kind==='bug'&&!w.ladybug&&!w.rhino||isRain(w.kind)&&!w.umbrellaOn&&!w.parasol);
     $('worldAction').disabled=gardenBusy();
     $('worldAction').textContent=w.kind==='bug'?(g.inventory.spray?`살충제 뿌리기 · ${g.inventory.spray}개`:'살충제 사러 가기'):(w.umbrellaOwned?'우산 씌우기':'우산 사러 가기');
@@ -3145,7 +3145,7 @@
     const lush=document.querySelector('[data-buy="gentle"]').closest('.shop-item').cloneNode(true);
     lush.innerHTML=lush.innerHTML.replaceAll('gentle','lush').replaceAll('햇살 비료','반짝 비료').replaceAll('20코인','50코인').replaceAll('20 코인','50 코인').replaceAll('+1','+3');
     document.querySelector('.shop-catalog .shop-items').append(lush);
-    for(const [k,txt,badge,bag] of [['thrift','기본 정답 양분 <strong>절반</strong> · 코인 <strong>+3</strong>','½','#e8e2c2'],['gold','양분 대신 기본 정답마다 코인 <strong>+5</strong>','🪙','#f2d27a']]){
+    for(const [k,txt,badge,bag] of [['thrift','기본 정답 양분 <strong>절반</strong> · 코인 <strong>+3</strong>','½','#e8e2c2'],['gold','양분 대신 기본 정답마다 코인 <strong>+5</strong>','','#f2d27a']]){
       const it=FERTILIZERS[k],card=document.querySelector('[data-buy="gentle"]').closest('.shop-item').cloneNode(true);
       card.innerHTML=card.innerHTML.replaceAll('gentle',k).replaceAll('햇살 비료',it.name).replaceAll('20코인',it.price+'코인').replaceAll('20 코인',it.price+' 코인').replace('>+1<','>'+badge+'<').replace('fill="#efdfae"',`fill="${bag}"`);
       card.querySelector('.fertilizer-benefit').innerHTML=txt;card.querySelector('.shop-duration').textContent='정답 10회 동안 · 코인을 모을 때 좋아요';
@@ -3292,7 +3292,7 @@
     for(const [q,cls0,name] of sel){const el=document.querySelector(q);if(!el||name==='반딧불 등불'&&!broken.has(name))continue;any=true;const cls=broken.has(name)?'leave-break':cls0;
       const ghost=el.cloneNode(true);ghost.classList.add('tool-leaving',cls);ghost.classList.remove('world-umbrella','gear-parasol-top','placed-heater','gear-scene');
       const cs=getComputedStyle(el);Object.assign(ghost.style,{position:'absolute',left:el.offsetLeft+'px',top:el.offsetTop+'px',width:el.offsetWidth+'px',height:el.offsetHeight+'px',right:'auto',bottom:'auto',translate:cs.translate,zIndex:cs.zIndex==='auto'?'6':cs.zIndex,margin:'0'});
-      el.parentElement.append(ghost);if(cls==='leave-break'){ghost.insertAdjacentHTML('beforeend','<span class="break-puff">✨</span>');}setTimeout(()=>ghost.remove(),1500);}
+      el.parentElement.append(ghost);if(cls==='leave-break'){ghost.insertAdjacentHTML('beforeend','<span class="break-puff"></span>');}setTimeout(()=>ghost.remove(),1500);}
     if(any)forestAudio.effect('dress');
   }
   function onWeatherEnd(was,w){
@@ -3373,7 +3373,7 @@
     else if(k==='fan'||k==='heater'){h[k]=true;h[k+'Uses']=GEAR_USES[k];}
     else g.gear[k]=GEAR_USES[k];
     save();renderCare();renderShop();forestAudio.effect('dress');
-    $('shopMessage').textContent=`🔧 ${TOOL_NAME[k]}${hasBatchim(TOOL_NAME[k])?'을':'를'} 고쳤어요! 다시 ${GEAR_USES[k]}번 쓸 수 있어요. −${price} 코인`;
+    $('shopMessage').textContent=` ${TOOL_NAME[k]}${hasBatchim(TOOL_NAME[k])?'을':'를'} 고쳤어요! 다시 ${GEAR_USES[k]}번 쓸 수 있어요. −${price} 코인`;
     return true;
   }
   for(const [k,id] of Object.entries(TOOL_BTN)){
@@ -3395,7 +3395,7 @@
       const has=k==='ladybug'?left>0:g.owned[k];
       if(stock){stock.classList.add('dur-stock');stock.innerHTML=has?(left===0?`${durBar(0,full)}<b>다 닳았어요 · 수리가 필요해요</b>`:`${durBar(left,full)}<b>${status(k)}</b>`):`${durBar(full,full)}<b>새 도구 내구도</b>`;}
       if(k==='ladybug'){btn.textContent=`${GEAR_ITEMS.ladybug.price} 코인으로 ${left?'더 데려오기':'구매'}`;continue;}
-      if(g.owned[k]&&left===0){btn.textContent=`🔧 ${REPAIR_PRICE[k]} 코인으로 수리`;btn.disabled=gardenBusy()||g.coins<REPAIR_PRICE[k];btn.classList.add('repair');}
+      if(g.owned[k]&&left===0){btn.textContent=` ${REPAIR_PRICE[k]} 코인으로 수리`;btn.disabled=gardenBusy()||g.coins<REPAIR_PRICE[k];btn.classList.add('repair');}
       else if(g.owned[k]){btn.textContent='보유 중 · 다 닳으면 수리해요';btn.disabled=true;btn.classList.remove('repair');}
       else{btn.textContent=`${TOOL_PRICE[k]} 코인으로 구매`;btn.disabled=gardenBusy()||g.coins<TOOL_PRICE[k];btn.classList.remove('repair');}
     }
@@ -3460,7 +3460,7 @@
   installWaterShop();
 
   // ===== 숲 펫 (두더지 · 개구리 · 장수풍뎅이 · 나비 · 아기 판다 · 고슴도치 · 다람쥐) =====
-  // 상점 › 🐾 펫에서 500코인에 데려와요. 산 펫은 모두 정원을 돌아다니고, 저마다 능력이 하나씩 있어요.
+  // 상점 › 펫에서 500코인에 데려와요. 산 펫은 모두 정원을 돌아다니고, 저마다 능력이 하나씩 있어요.
   // 친밀도(하트): 함께 한 판을 마칠 때 +2, 쓰다듬기 +1(하루 5번까지), 능력을 쓸 때 +3. 20마다 하트 1개 · 최대 5개.
   const PET_PRICE=500;
   // 펫 능력 확률 (테스트 주소 ?test=1 에서만 바꿀 수 있어요)
@@ -3569,7 +3569,7 @@
     frog:{name:'개구리',zh:'青蛙',py:'qīngwā',nick:'개굴이',ability:'비가 오면 빗속에서 노래하며 친구의 수분을 채워 줘요.'},
     rhino:{name:'장수풍뎅이',zh:'独角仙',py:'dújiǎoxiān',nick:'장군이',ability:'벌레가 오면 가끔 힘으로 쫓아 줘요. 무당벌레와 달리 닳지 않아요.'},
     butterfly:{name:'나비',zh:'蝴蝶',py:'húdié',nick:'팔랑이',ability:'친구 주변을 날며 꽃가루를 뿌려 양분 +10을 줘요(하루 한 번).'},
-    panda:{name:'아기 판다',zh:'熊猫',py:'xióngmāo',nick:'판판',ability:'하루 한 번 ‘오늘의 중국어 한마디’ 깜짝 문제를 내요. 맞히면 코인 +10! 머리 위에 ❓가 뜨면 판다를 눌러요.'},
+    panda:{name:'아기 판다',zh:'熊猫',py:'xióngmāo',nick:'판판',ability:'하루 한 번 ‘오늘의 중국어 한마디’ 깜짝 문제를 내요. 맞히면 코인 +10! 머리 위에 가 뜨면 판다를 눌러요.'},
     hedgehog:{name:'고슴도치',zh:'刺猬',py:'cìwei',nick:'도치',ability:'찬바람이 불면 가끔 친구 옆에 꼭 붙어서 감기를 막아 줘요.'},
     squirrel:{name:'다람쥐',zh:'松鼠',py:'sōngshǔ',nick:'토리',ability:'하루 한 번 도토리를 모아 와서 물통에 물 1칸을 채우거나 비료를 하나 줘요.'}
   };
@@ -3701,8 +3701,8 @@
     const p=petsOf().mole,g=profile.garden;
     setTimeout(()=>{
       if(p.day!==petToday()&&Math.random()<.4){p.day=petToday();const coins=3+Math.floor(Math.random()*8);g.coins=Math.min(9999999,g.coins+coins);addLove('mole',3);save();renderCare();
-        el.insertAdjacentHTML('beforeend','<span class="pet-pop">🪙</span>');setTimeout(()=>el.querySelector('.pet-pop')?.remove(),1800);
-        petSay('mole',['我挖到宝贝了。收好。',`보물을 캐냈다. 🪙 +${coins} 코인. 소중히 써라.`,'happy'],5200);forestAudio.effect('correct');}
+        el.insertAdjacentHTML('beforeend','<span class="pet-pop"></span>');setTimeout(()=>el.querySelector('.pet-pop')?.remove(),1800);
+        petSay('mole',['我挖到宝贝了。收好。',`보물을 캐냈다.  +${coins} 코인. 소중히 써라.`,'happy'],5200);forestAudio.effect('correct');}
       else petSay('mole',Math.random()<.4?pick([['嘿。我上来看看你。','흠. 잘 지내나 보러 왔다.','serious'],['今天也在认真学习吗？','오늘도 성실하게 공부하고 있나?','serious']]):petLine('mole'));
     },700);
     setTimeout(()=>{el.classList.remove('popping','busy');el.classList.add('underground');},7000);
@@ -3724,7 +3724,7 @@
     p.day=petToday();el.classList.add('busy','pollen-flight');el.style.transitionDuration='1.2s';el.style.left='42%';el.style.top='22%';
     const fx=document.createElement('div');fx.className='pollen-burst';fx.setAttribute('aria-hidden','true');
     fx.innerHTML=Array.from({length:14},(_,i)=>`<i style="--dx:${Math.round(Math.cos(i*.45)*90)}px;--dy:${Math.round(40+Math.abs(Math.sin(i*.7))*90)}px;animation-delay:${.2+i*.06}s"></i>`).join('');
-    setTimeout(()=>{petLayer().append(fx);const got=addPetXP(10);addLove('butterfly',3);petSay('butterfly',['送你花粉～',got?`꽃가루 솔솔~ 양분 +${got} 선물이야 🌸`:'꽃가루 솔솔~ 🌸','happy'],5200);forestAudio.effect('correct');},1300);
+    setTimeout(()=>{petLayer().append(fx);const got=addPetXP(10);addLove('butterfly',3);petSay('butterfly',['送你花粉～',got?`꽃가루 솔솔~ 양분 +${got} 선물이야`:'꽃가루 솔솔~','happy'],5200);forestAudio.effect('correct');},1300);
     setTimeout(()=>{fx.remove();el.classList.remove('busy','pollen-flight');},4200);
   }
   // 펫과 친구의 대화
@@ -3739,7 +3739,7 @@
     if(petTick%2===0)wander();
     if(petEls.mole&&petTick%45===20)molePop();
     if(petEls.butterfly&&petTick===12)butterflyPollen();
-    if(petEls.panda&&petTick>=18&&petsOf().panda.day!==petToday()&&!petEls.panda.classList.contains('quiz-ready')){petEls.panda.classList.add('quiz-ready');petSay('panda',['熊猫来考考你！','판다가 묻는다! 나를 눌러 봐 ❓','happy'],5000);}
+    if(petEls.panda&&petTick>=18&&petsOf().panda.day!==petToday()&&!petEls.panda.classList.contains('quiz-ready')){petEls.panda.classList.add('quiz-ready');petSay('panda',['熊猫来考考你！','판다가 묻는다! 나를 눌러 봐 ','happy'],5000);}
     if(petEls.squirrel&&petTick>=30)squirrelGift();
     if(petEls.hedgehog&&profile.garden.world.kind!=='wind')petEls.hedgehog.classList.remove('huddle');
     if(petTick%55===40&&Math.random()<.7)petTalk();
@@ -3762,7 +3762,7 @@
     }
     if(ok&&isRain(w.kind)&&own.includes('frog')){
       const g=profile.garden,boost=(w.kind==='heavyRain'?9:6)*HOUR;g.lastWatered=Math.min(Date.now(),g.lastWatered+boost);g.penaltySteps=0;addLove('frog',3);save();
-      setTimeout(()=>{renderCare();petSay('frog',['呱呱～下雨啦，我来唱歌！',`개굴개굴~ 비다 비! 노래하며 수분을 채웠지롱 💧`,'happy'],5200);},2500);
+      setTimeout(()=>{renderCare();petSay('frog',['呱呱～下雨啦，我来唱歌！',`개굴개굴~ 비다 비! 노래하며 수분을 채웠지롱 `,'happy'],5200);},2500);
     }
     return ok;};}
   let rhinoPending=false;
@@ -3774,7 +3774,7 @@
     setTimeout(()=>{
       const layer=$('homeHabitat').querySelector('.world-layer'),flee=layer?.cloneNode(true);
       w.kind=null;w.rhino=false;w.remainingMs=0;w.nextMs=worldGap();addLove('rhino',3);save();renderWorld();renderCare();
-      if(flee){flee.className='care-tool bugs-flee';flee.querySelectorAll('.world-fly').forEach((f,i)=>{f.style.setProperty('--fx',(i%2?1:-1)*(160+i*20)+'px');f.style.setProperty('--fy',(-40-i*12)+'px');f.insertAdjacentHTML('beforeend','<span class="fly-sweat">💦</span>');});$('homeHabitat').append(flee);setTimeout(()=>flee.remove(),2200);}
+      if(flee){flee.className='care-tool bugs-flee';flee.querySelectorAll('.world-fly').forEach((f,i)=>{f.style.setProperty('--fx',(i%2?1:-1)*(160+i*20)+'px');f.style.setProperty('--fy',(-40-i*12)+'px');f.insertAdjacentHTML('beforeend','<span class="fly-sweat"></span>');});$('homeHabitat').append(flee);setTimeout(()=>flee.remove(),2200);}
       forestAudio.effect('correct');
     },1100);
     setTimeout(()=>{el.classList.remove('busy','charging');petSay('rhino',pick([['哼！再也别来了！','흥! 다시는 오지 마라!','angry'],['勇士出马，一个不留！','용사가 나서면 하나도 안 남지!','happy']]),4200);},3200);
@@ -3791,7 +3791,7 @@
     for(const o of shuffle(opts)){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=meaning(o);
       b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.disabled=true);b.classList.add(o===w?'is-correct':'is-wrong');[...box.children].find(x=>x.textContent===meaning(w))?.classList.add('is-correct');
         const p=petsOf().panda,g=profile.garden;p.day=petToday();petEls.panda?.classList.remove('quiz-ready');
-        if(o===w){g.coins=Math.min(9999999,g.coins+10);addLove('panda',3);$('pandaQuizResult').textContent='정답! 🪙 +10 코인 · 판다가 기뻐해요';forestAudio.effect('correct');setTimeout(()=>petSay('panda',['答对啦！奖励你！','딩동댕! 상으로 코인 10개!','happy']),900);}
+        if(o===w){g.coins=Math.min(9999999,g.coins+10);addLove('panda',3);$('pandaQuizResult').textContent='정답!  +10 코인 · 판다가 기뻐해요';forestAudio.effect('correct');setTimeout(()=>petSay('panda',['答对啦！奖励你！','딩동댕! 상으로 코인 10개!','happy']),900);}
         else{rememberAnswer(w,false);$('pandaQuizResult').textContent=`아쉬워요! ‘${w.hanzi}’의 뜻은 ‘${meaning(w)}’예요. 다음 모험에서 다시 나와요.`;setTimeout(()=>petSay('panda',['没关系，慢慢来～','괜찮아, 천천히 하자~','normal']),900);}
         save();renderCare();setTimeout(()=>{if($('pandaQuiz').open)$('pandaQuiz').close();},2600);};
       box.append(b);}
@@ -3804,20 +3804,20 @@
     p.day=petToday();el.classList.add('busy');moveTo(el,40,.6,4);
     const canTank=g.tankCap>g.tank,gift=canTank&&Math.random()<.5?'tank':'fert';
     setTimeout(()=>{
-      if(gift==='tank'){g.tank++;petSay('squirrel',['我用橡子壳接了露水！','도토리 껍질에 이슬을 모아 왔어! 물통 +1 💧','happy'],5200);}
-      else{g.inventory.gentle=Math.min(999,(g.inventory.gentle||0)+1);petSay('squirrel',['我在橡子下面找到了肥料！','도토리 밑에서 햇살 비료를 찾았어! 바구니에 넣어 둘게 🌱','happy'],5200);}
-      el.insertAdjacentHTML('beforeend','<span class="pet-pop">🌰</span>');setTimeout(()=>el.querySelector('.pet-pop')?.remove(),1800);
+      if(gift==='tank'){g.tank++;petSay('squirrel',['我用橡子壳接了露水！','도토리 껍질에 이슬을 모아 왔어! 물통 +1 ','happy'],5200);}
+      else{g.inventory.gentle=Math.min(999,(g.inventory.gentle||0)+1);petSay('squirrel',['我在橡子下面找到了肥料！','도토리 밑에서 햇살 비료를 찾았어! 바구니에 넣어 둘게','happy'],5200);}
+      el.insertAdjacentHTML('beforeend','<span class="pet-pop"></span>');setTimeout(()=>el.querySelector('.pet-pop')?.remove(),1800);
       addLove('squirrel',3);save();renderCare();forestAudio.effect('correct');el.classList.remove('busy');
     },900);
   }
   // 함께 한 판을 마치면 친밀도 +2
   {const _fin=finish;finish=function(){const st=state;_fin.apply(this,arguments);if(st&&st.mode==='main'&&st.kind!=='refill'&&st.answered>=5)for(const k of ownedPets())addLove(k,2);};}
 
-  // ---- 상점 › 🐾 펫 ----
+  // ---- 상점 › 펫 ----
   function installPetShop(){
     const box=document.querySelector('#gardenShop .gear-items');if(!box)return;
     for(const k of PET_KEYS){const it=PET_INFO[k],card=document.createElement('article');card.className='shop-item pet-item';
-      card.innerHTML=`${petSVG(k)}<h3>${it.name} <small lang="zh-CN">${it.zh} ${it.py}</small></h3><p class="fertilizer-benefit">${it.ability}</p><p class="stock" id="pet-${k}Stock"></p><button type="button" class="primary" id="buy-pet-${k}"></button><button type="button" class="secondary pet-dex-open">📖 펫 도감 보기</button>`;
+      card.innerHTML=`${petSVG(k)}<h3>${it.name} <small lang="zh-CN">${it.zh} ${it.py}</small></h3><p class="fertilizer-benefit">${it.ability}</p><p class="stock" id="pet-${k}Stock"></p><button type="button" class="primary" id="buy-pet-${k}"></button><button type="button" class="secondary pet-dex-open">펫 도감 보기</button>`;
       box.append(card);$('buy-pet-'+k).onclick=()=>buyPet(k);card.querySelector('.pet-dex-open').onclick=openPetDex;}
   }
   function buyPet(k){
@@ -3832,33 +3832,33 @@
       $('pet-'+k+'Stock').textContent=own?`‘${p[k].name}’ ${heartText(k)}`:'아직 만나지 못했어요';
       b.textContent=own?'보유 중 · 함께 지내요 ♥':`${PET_PRICE} 코인으로 데려오기`;b.disabled=gardenBusy()||own||g.coins<PET_PRICE;}
   }
-  SHOP_CATS.push({id:'pet',name:'🐾 펫',keys:PET_KEYS.map(k=>'pet-'+k)});PET_KEYS.forEach(k=>SHOP_NAMES['pet-'+k]=PET_INFO[k].name);
+  SHOP_CATS.push({id:'pet',name:'펫',keys:PET_KEYS.map(k=>'pet-'+k)});PET_KEYS.forEach(k=>SHOP_NAMES['pet-'+k]=PET_INFO[k].name);
   {const _rs=renderSupplies;renderSupplies=function(){_rs();renderPetShop();};}
 
   // ---- 펫 도감 ----
   function checkDexComplete(){const g=profile.garden;if(ownedPets().length===PET_KEYS.length&&!g.dexDone){g.dexDone=true;PET_KEYS.forEach(refreshPetArt);g.coins=Math.min(9999999,g.coins+100);save();renderCare();
-    setTimeout(()=>friendSay('森林朋友都到齐了！','펫 도감 완성! 칭호 ‘숲 친구 수집가’, 보너스 100코인, 그리고 🎨 펫 색깔 바꾸기가 열렸어! 펫 도감에서 바꿔 봐 🏅'),1500);}}
+    setTimeout(()=>friendSay('森林朋友都到齐了！','펫 도감 완성! 칭호 ‘숲 친구 수집가’, 보너스 100코인, 그리고 펫 색깔 바꾸기가 열렸어! 펫 도감에서 바꿔 봐'),1500);}}
   // 도감을 완성하면 펫마다 색깔을 고를 수 있어요. 완성 전에는 잠금 안내만 보여요.
   function petStyler(k){
     const box=document.createElement('div');box.className='dex-style';
-    if(!profile.garden.dexDone){box.innerHTML='<p class="dex-style-lock">🔒 모든 펫을 만나면 🎨 색깔 바꾸기가 열려요</p>';return box;}
+    if(!profile.garden.dexDone){box.innerHTML='<p class="dex-style-lock"> 모든 펫을 만나면 색깔 바꾸기가 열려요</p>';return box;}
     const p=petsOf()[k];
     const row=(label,list,field)=>{const r=document.createElement('div');r.className='dex-style-row';const t=document.createElement('span');t.textContent=label;r.append(t);
       for(const [id,name] of list){const b=document.createElement('button');b.type='button';b.className='dex-chip';b.textContent=name;b.setAttribute('aria-pressed',String(p[field]===id));
         b.onclick=()=>{p[field]=id;save();refreshPetArt(k);openPetDex();forestAudio.effect('dress');};r.append(b);}
       return r;};
-    box.append(row('🎨 색깔',PET_COLORS,'color'));return box;
+    box.append(row('색깔',PET_COLORS,'color'));return box;
   }
   function refreshPetArt(k){const body=petEls[k]?.querySelector('.pet-body');if(body)body.innerHTML=petSVG(k,petLook(k));}
   function openPetDex(){
     const d=$('petDexDialog'),list=$('petDexList'),p=petsOf(),keepScroll=d.open?d.scrollTop:0;list.replaceChildren();
     for(const k of PET_KEYS){const it=PET_INFO[k],own=p[k]?.owned,card=document.createElement('section');card.className='dex-card'+(own?'':' dex-locked');
       const days=own?Math.max(1,Math.ceil((Date.now()-p[k].since)/86400000)):0;
-      card.innerHTML=`<div class="dex-art">${petSVG(k,petLook(k))}</div><div class="dex-info"><h3>${own?'':'❔ '}${it.name} <small lang="zh-CN">${it.zh} ${it.py}</small></h3>${own?`<p class="dex-name"><b>‘${p[k].name}’</b> <button type="button" class="dex-rename">✏️ 이름 짓기</button></p><p class="dex-hearts" aria-label="친밀도 하트 ${petHearts(k)}개">${heartText(k)} <small>${petHearts(k)>=5?'단짝!':`다음 하트까지 ${20-p[k].love%20}`}</small></p><p class="tiny">함께한 지 ${days}일 · 쓰다듬은 횟수 ${p[k].patTotal||0}번</p>`:'<p class="tiny">상점 › 🐾 펫에서 500코인에 만날 수 있어요.</p>'}<p class="dex-ability">${it.ability}</p></div>`;
+      card.innerHTML=`<div class="dex-art">${petSVG(k,petLook(k))}</div><div class="dex-info"><h3>${own?'':' '}${it.name} <small lang="zh-CN">${it.zh} ${it.py}</small></h3>${own?`<p class="dex-name"><b>‘${p[k].name}’</b> <button type="button" class="dex-rename">이름 짓기</button></p><p class="dex-hearts" aria-label="친밀도 하트 ${petHearts(k)}개">${heartText(k)} <small>${petHearts(k)>=5?'단짝!':`다음 하트까지 ${20-p[k].love%20}`}</small></p><p class="tiny">함께한 지 ${days}일 · 쓰다듬은 횟수 ${p[k].patTotal||0}번</p>`:'<p class="tiny">상점 › 펫에서 500코인에 만날 수 있어요.</p>'}<p class="dex-ability">${it.ability}</p></div>`;
       if(own)card.querySelector('.dex-info').append(petStyler(k));
       if(own)card.querySelector('.dex-rename').onclick=()=>{const name=(prompt(`${it.name}의 새 이름 (8자까지)`,p[k].name)||'').trim().slice(0,8);if(name){p[k].name=name;save();openPetDex();renderPetShop();petSay(k,['我喜欢这个名字！',`‘${name}’! 마음에 들어!`]);}};
       list.append(card);}
-    const n=ownedPets().length;$('petDexCount').textContent=`${n} / ${PET_KEYS.length} 만남`+(profile.garden.dexDone?' · 🏅 숲 친구 수집가':'');
+    const n=ownedPets().length;$('petDexCount').textContent=`${n} / ${PET_KEYS.length} 만남`+(profile.garden.dexDone?' · 숲 친구 수집가':'');
     if(!d.open){if($('gardenShop').open)$('gardenShop').close();d.showModal();}else d.scrollTop=keepScroll;
   }
   $('petDexClose').onclick=()=>$('petDexDialog').close();
@@ -3880,7 +3880,7 @@
     if(!words.length)return false;
     const list=$('retryList');list.replaceChildren();
     for(const w of words){const row=document.createElement('div');row.className='review-item';const c=document.createElement('div');const zh=document.createElement('strong');zh.textContent=w.hanzi;zh.lang='zh-CN';const py=document.createElement('small');py.textContent=w.pinyin;const ko=document.createElement('small');ko.textContent=(w.isPhrase?'짝꿍어휘 · ':'')+w.meaning;c.append(zh,py,ko);
-      const btn=document.createElement('button');btn.className='secondary';btn.type='button';btn.textContent='🔊';btn.setAttribute('aria-label',`${w.hanzi} 발음 듣기`);btn.onclick=()=>speak(w);row.append(c,btn);list.append(row);}
+      const btn=document.createElement('button');btn.className='secondary';btn.type='button';btn.textContent='';btn.setAttribute('aria-label',`${w.hanzi} 발음 듣기`);btn.onclick=()=>speak(w);row.append(c,btn);list.append(row);}
     $('retryStudy').showModal();return true;
   }
   $('retryGo').onclick=()=>{$('retryStudy').close();resetFriend();start([...profile.garden.retry]);};
@@ -3907,7 +3907,7 @@
     const level=$('levelSelect').value,size=$('roundSize').value;
     const due=levelReady(Number(level))?sectionWords(Number(level)).filter(w=>isDue(memoryOf(w))).length:0;
     $('quickStartLabel').textContent='오늘의 모험 떠나기';
-    $('quickStartInfo').textContent=(difficulty()==='easy'?'🌱 쉬운 모드':'🔥 어려운 모드')+` · HSK ${level}급`+(sectionOf(Number(level))!=='all'?` ${sectionLabel(Number(level))}`:'')+` · ${size==='all'?'전체':size+'문제'}`;
+    $('quickStartInfo').textContent=(difficulty()==='easy'?'쉬운 모드':'어려운 모드')+` · HSK ${level}급`+(sectionOf(Number(level))!=='all'?` ${sectionLabel(Number(level))}`:'')+` · ${size==='all'?'전체':size+'문제'}`;
     $('quickStart').disabled=$('startBtn').disabled&&levelState[Number(level)]!=='loading';
   }
   $('quickStart').onclick=()=>{
