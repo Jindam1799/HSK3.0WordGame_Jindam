@@ -1015,6 +1015,13 @@
     const out=art.replace(/#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b/g,m=>map[m.toLowerCase()]||m);
     if(tintCache.size>300)tintCache.clear();tintCache.set(key,out);return out;
   }
+  // 덩이가 숲 친구들에게 선물한 콧수염 (숲 설정에서 뗄 수 있음)
+  let stacheOn=true;try{stacheOn=localStorage.getItem('jindam-forest-stache')!=='off';}catch(e){}
+  function stache(x,y,k){
+    const side=sx=>{const X=d=>(x+sx*d*k).toFixed(1),Y=d=>(y+3+d*k).toFixed(1);
+      return `M${X(0)} ${Y(4)}C${X(5)} ${Y(0)} ${X(12)} ${Y(0)} ${X(18)} ${Y(4)}C${X(21)} ${Y(6.5)} ${X(25)} ${Y(6)} ${X(27)} ${Y(1.5)}C${X(29)} ${Y(7)} ${X(25)} ${Y(13)} ${X(18)} ${Y(12)}C${X(12)} ${Y(11.5)} ${X(5)} ${Y(9.5)} ${X(0)} ${Y(8.5)}Z`;};
+    return `<path class="stache" d="${side(-1)}${side(1)}" fill="#5c4030" stroke="#4a3225" stroke-width="${(.8*k).toFixed(1)}" stroke-linejoin="round"/><path d="M${x-4*k} ${y+3+11.5*k}Q${x} ${y+3+15*k} ${x+4*k} ${y+3+11.5*k}" stroke="#38442d" stroke-width="${2*k}" fill="none" stroke-linecap="round"/>`;
+  }
   let shadeSeq=0;
   function creatureSVG(pet,route,level,color='#aac875',silhouette=false,branch,tint,rich=false){
     const g=plantGeometry(pet,route,level,branch),kind=g.family,adult=g.adult;let richOverlay='';
@@ -1121,16 +1128,16 @@
     if(tint&&tint!=='original'&&!silhouette)art=tintArt(art,tint,kind,g.form&&branchOf(pet,route,level,adult,branch)==='bamboo');
     // SVG filter is local to each SVG. Silhouette removes all fill/stroke colors and facial detail.
     if(silhouette)art=art.replace(/fill="[^"]+"/g,'fill="#34453d"').replace(/stroke="[^"]+"/g,'stroke="#34453d"').replace(/opacity="[^"]+"/g,'opacity="1"');
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" aria-hidden="true"><g transform="translate(${90*(1-g.scale)} ${197*(1-g.scale)}) scale(${g.scale})"><g class="plant-body"><g class="plant-art">${art}</g>${richOverlay}</g>${silhouette?'':charm+`<g class="expression-normal">${face}</g><g class="expression-happy"><path d="M${fx-16} ${fy+1}q6 -10 12 0M${fx+4} ${fy+1}q6 -10 12 0" fill="none" stroke="#38442d" stroke-width="2.6" stroke-linecap="round"/><path d="M${fx-7} ${fy+8}q7 4 14 0q-1 14-7 14t-7-14" fill="#79473f"/><path d="M${fx-4} ${fy+17}q4 -4 8 0" fill="none" stroke="#edaaa0" stroke-width="3"/><ellipse cx="${fx-19}" cy="${fy+9}" rx="6" ry="3.5" fill="#eaa28d" opacity=".8"/><ellipse cx="${fx+19}" cy="${fy+9}" rx="6" ry="3.5" fill="#eaa28d" opacity=".8"/></g><g class="expression-lift"><circle cx="${fx-10}" cy="${fy}" r="4" fill="#38442d"/><circle cx="${fx+10}" cy="${fy}" r="4" fill="#38442d"/><ellipse cx="${fx}" cy="${fy+10}" rx="4" ry="6" fill="#68483a"/></g><g class="expression-land"><path d="M${fx-15} ${fy-4}l7 4-7 4M${fx+15} ${fy-4}l-7 4 7 4M${fx-5} ${fy+12}q5 -5 10 0" stroke="#38442d" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>`}</g></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 210" aria-hidden="true"><g transform="translate(${90*(1-g.scale)} ${197*(1-g.scale)}) scale(${g.scale})"><g class="plant-body"><g class="plant-art">${art}</g>${richOverlay}</g>${silhouette?'':charm+`<g class="expression-normal">${face}</g><g class="expression-happy"><path d="M${fx-16} ${fy+1}q6 -10 12 0M${fx+4} ${fy+1}q6 -10 12 0" fill="none" stroke="#38442d" stroke-width="2.6" stroke-linecap="round"/><path d="M${fx-7} ${fy+8}q7 4 14 0q-1 14-7 14t-7-14" fill="#79473f"/><path d="M${fx-4} ${fy+17}q4 -4 8 0" fill="none" stroke="#edaaa0" stroke-width="3"/><ellipse cx="${fx-19}" cy="${fy+9}" rx="6" ry="3.5" fill="#eaa28d" opacity=".8"/><ellipse cx="${fx+19}" cy="${fy+9}" rx="6" ry="3.5" fill="#eaa28d" opacity=".8"/></g><g class="expression-lift"><circle cx="${fx-10}" cy="${fy}" r="4" fill="#38442d"/><circle cx="${fx+10}" cy="${fy}" r="4" fill="#38442d"/><ellipse cx="${fx}" cy="${fy+10}" rx="4" ry="6" fill="#68483a"/></g><g class="expression-land"><path d="M${fx-15} ${fy-4}l7 4-7 4M${fx+15} ${fy-4}l-7 4 7 4M${fx-5} ${fy+12}q5 -5 10 0" stroke="#38442d" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>`+(stacheOn?stache(fx,fy,g.form?(g.form.fs||1):kind==='seed'||kind==='sprout'?.8:.72):'')}</g></svg>`;
   }
   const LOOK_DEFAULT = Object.freeze({pet:'', color:'original', head:'none', face:'none', neck:'none', scene:'meadow', back:'none', charm:'none', name:''});
   // [id, label, icon or color, required level]. Unlocks never consume 양분.
   const WARDROBE = {
     pet: {label:'01 · Lv.3 성장 계열 선택',items:[['petal','마음꽃','🌷',3],['mushroom','마음송이','🍄',3],['succulent','마음담이','🪴',3]]},
     color: {label:'02 · 친구 분위기 색',items:[['original','원래 색','conic-gradient(#f2c94c,#e98a6a,#9fb8d9,#8cbf5a,#f2c94c)',1],['spring','봄 벚꽃','#f4b6c8',1],['summer','여름 햇살','#f2c94c',1],['autumn','가을 단풍','#d9653b',1],['winter','겨울 눈꽃','#eef1f4',1],['sunset','노을','#f08a5d',3],['dawn','새벽 하늘','#c9b8e0',3],['moon','달빛','#9fb8d9',5]]},
-    head: {label:'03 · 머리 장식',items:[['none','없음','—',1],['ribbon','리본','🎀',1],['flower','꽃','🌼',2],['cap','모자','🧢',3],['crown','왕관','👑',5],['wizard','마법 모자','🧙',8]]},
+    head: {label:'03 · 머리 장식',items:[['none','없음','—',1],['ribbon','리본','🎀',1],['flower','꽃','🌼',2],['tigerhat','호랑이 모자 虎头帽','🐯',1],['cap','모자','🧢',3],['crown','왕관','👑',5],['wizard','마법 모자','🧙',8]]},
     face: {label:'04 · 얼굴 장식',items:[['none','없음','—',1],['glasses','동글 안경','👓',2],['stars','스타 안경','⭐',4]]},
-    neck: {label:'05 · 목 장식',items:[['none','없음','—',1],['bow','나비넥타이','🎀',2],['scarf','목도리','🧣',3],['medal','성장 메달','🏅',6]]},
+    neck: {label:'05 · 목 장식',items:[['none','없음','—',1],['knot','중국 매듭 中国结','🧧',1],['bow','나비넥타이','🎀',2],['scarf','목도리','🧣',3],['medal','성장 메달','🏅',6]]},
     back:{label:'06 · 날개와 망토',items:[['none','없음','—',1],['wings','요정 날개','🦋',4],['cape','탐험 망토','🦸',6],['sparkle','반짝 오라','✨',9]]},
     charm:{label:'07 · 성장 선물',items:[['none','없음','—',1],['routegift','성장길 보석','💎',10]]},
     scene: {label:'08 · 친구의 정원',items:[['meadow','우리 숲','🌿',1],['sunset','노을 정원','🌅',2],['night','별빛 정원','🌙',4],['blossom','벚꽃 산책길','🌸',5],['rainbow','무지개 정원','🌈',7],['beach','햇살 바닷가','🏖️',8],['snow','눈 내리는 숲','❄️',10],['bamboo','판다의 대나무 숲','🎋',12],['chinese','중국 정원','🏯',14],['lantern','등불 축제','🏮',16],['skyisland','구름 위 하늘섬','☁️',18],['galaxy','은하수 정원','🌌',20]]}
@@ -1143,6 +1150,8 @@
     const art={
       ribbon:'<path d="M46 43Q19 17 10 28L13 67Q30 72 46 54M54 43Q81 17 90 28L87 67Q70 72 54 54" fill="#d88d91"/><path d="M39 55L28 86 45 80 51 62M61 55L73 86 56 80 49 62" fill="#c8757c"/><path d="M17 35L40 46M82 35L61 46" stroke="#f0bec0"/><rect x="41" y="39" width="18" height="24" rx="7" fill="#e7a4a6"/>',
       flower:'<path d="M49 56Q64 75 83 71Q80 56 59 54" fill="#819e66"/><g fill="#f3dfad"><ellipse cx="50" cy="29" rx="12" ry="20"/><ellipse cx="50" cy="29" rx="12" ry="20" transform="rotate(72 50 50)"/><ellipse cx="50" cy="29" rx="12" ry="20" transform="rotate(144 50 50)"/><ellipse cx="50" cy="29" rx="12" ry="20" transform="rotate(216 50 50)"/><ellipse cx="50" cy="29" rx="12" ry="20" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="15" fill="#cfaa61"/><circle cx="46" cy="46" r="3" fill="#efcc86" stroke="none"/>',
+      tigerhat:'<path d="M18 42Q6 16 30 14Q40 16 42 26ZM82 42Q94 16 70 14Q60 16 58 26Z" fill="#cc6a5c"/><path d="M23 33Q17 20 30 20Q36 22 37 28ZM77 33Q83 20 70 20Q64 22 63 28Z" fill="#efc56d" stroke="none"/><path d="M10 74Q8 26 50 24Q92 26 90 74Q50 62 10 74Z" fill="#d67767"/><path d="M42 31h16M43 38h14M41 45h18M50 31v14" stroke="#5e4030" stroke-width="3.5"/><circle cx="29" cy="52" r="8" fill="#fff8e6"/><circle cx="71" cy="52" r="8" fill="#fff8e6"/><circle cx="30" cy="53" r="4" fill="#4b3a2c" stroke="none"/><circle cx="70" cy="53" r="4" fill="#4b3a2c" stroke="none"/><path d="M45 54h10l-5 6Z" fill="#efc56d"/><g fill="#fff8e6"><circle cx="12" cy="74" r="8"/><circle cx="25" cy="71" r="8"/><circle cx="38" cy="69" r="8"/><circle cx="50" cy="68" r="8"/><circle cx="62" cy="69" r="8"/><circle cx="75" cy="71" r="8"/><circle cx="88" cy="74" r="8"/></g><g fill="#fff8e6" stroke="none"><rect x="12" y="66" width="76" height="8" rx="4"/></g>',
+      knot:'<path d="M50 4V16M50 70V78" stroke="#b9533f" stroke-width="4"/><g fill="none" stroke="#cc5f4c" stroke-width="6"><path d="M50 16L78 43L50 70L22 43Z"/><path d="M36 30L64 57M64 30L36 57M43 23L71 50M57 23L29 50"/></g><circle cx="19" cy="43" r="5" fill="none" stroke="#cc5f4c" stroke-width="4"/><circle cx="81" cy="43" r="5" fill="none" stroke="#cc5f4c" stroke-width="4"/><rect x="43" y="74" width="14" height="8" rx="3" fill="#e8c56d"/><path d="M45 82V98M50 82V99M55 82V98" stroke="#cc5f4c" stroke-width="3"/>',
       cap:'<path d="M16 57Q12 19 49 18Q81 21 81 58" fill="#83a99e"/><path d="M49 20Q34 35 40 56" fill="none" stroke="#bdd0b7"/><path d="M17 55Q52 44 81 56L94 66Q69 80 44 67L17 65Z" fill="#618a80"/><path d="M51 31l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1Z" fill="#dfcc8e" stroke-width="1"/>',
       crown:'<path d="M17 70L10 27 33 43 50 18 68 43 91 27 82 70Z" fill="#d8b86d"/><path d="M18 63H82V77H18Z" fill="#e5c985"/><g fill="#a5bd91"><circle cx="50" cy="49" r="7"/><circle cx="29" cy="55" r="4"/><circle cx="71" cy="55" r="4"/></g><path d="M23 69H76" stroke="#f8e5b2"/>',
       wizard:'<path d="M20 76L47 9Q52 29 68 33L80 76Z" fill="#8c87ab"/><path d="M24 62Q52 69 74 61L79 75 21 76Z" fill="#c8b281"/><ellipse cx="50" cy="79" rx="43" ry="10" fill="#6d698f"/><path d="M47 32l3 7 8 1-6 5 2 8-7-4-6 4 1-8-6-5 8-1Z" fill="#f4dc9d" stroke-width="1"/>',
@@ -1794,7 +1803,8 @@
       if(!$('welcomeScreen')||!$('welcomeScreen').hidden&&!document.querySelector('dialog[open]')){save?.();const url=new URL(location.href);url.searchParams.set('_refresh',Date.now());location.replace(url.href);}
     }).catch(()=>{});
   })();
-  $('welcomeFriends').innerHTML=['mushroom','petal','succulent'].map(p=>'<span>'+creatureSVG(p,null,3)+'</span>').join('');
+  $('welcomeFriends').innerHTML=['mushroom','deongi','petal'].map(p=>'<span>'+(p==='deongi'?'<img src="assets/deongi.svg" alt="">':creatureSVG(p,null,3))+'</span>').join('');
+  {const box=$('stacheToggle');if(box){box.checked=stacheOn;box.addEventListener('change',()=>{stacheOn=box.checked;try{localStorage.setItem('jindam-forest-stache',stacheOn?'on':'off');}catch(e){}renderProfile();friendSay(stacheOn?'我又有胡子啦！':'没有胡子，好清爽！',stacheOn?'콧수염을 다시 붙였어!':'콧수염을 떼니까 시원하다!');});}}
   let choosingEntryForest=false;
   // 환영 안내: 숲에 들어가기 전에 진담쌤 소개 영상과 덩어리 학습법을 보여 줘요.
   // 브라우저 규칙상 소리 있는 자동재생은 막혀 있어서, 소리 없이 자동재생하고 '소리 켜기'로 소리를 켜요.

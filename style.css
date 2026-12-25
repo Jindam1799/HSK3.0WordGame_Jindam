@@ -1295,3 +1295,15 @@ dialog#introDialog:not([open]){display:none!important}
 
 .settings-grid>.section-pick{grid-column:1/-1}.section-note{font-weight:400;color:var(--muted);font-size:10px}
 .dex-style{margin-top:6px;display:grid;gap:5px}.dex-style-lock{font-size:11.5px;color:var(--muted,#6b7b72);margin:2px 0}.dex-style-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.dex-style-row>span{font-size:11.5px;font-weight:700;color:#23473b;margin-right:2px}.dex-chip{border:1.5px solid var(--line,#e3e7dc);background:#fff;border-radius:999px;padding:2px 8px;font-size:11.5px;color:#3c5248;cursor:pointer;min-height:26px}.dex-chip[aria-pressed="true"]{border-color:var(--green,#315e48);background:#eef4ea;color:var(--green,#315e48);font-weight:700}
+
+/* ---------- 덩이 (2026-12-25): 첫 화면 산수와 등불, 콧수염 설정 ---------- */
+.welcome-hill,.welcome-branches{display:none}
+.welcome-screen::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:min(48vh,440px);background:url(assets/deongi-bg.svg) center bottom/auto 100% repeat-x;pointer-events:none}
+.welcome-screen::before{content:"";position:absolute;z-index:-1;inset:0 max(8px,calc(50% - 420px)) auto;height:190px;background:url(assets/deongi-lantern.svg) left top/66px auto no-repeat,url(assets/deongi-lantern.svg) right top/66px auto no-repeat;pointer-events:none;opacity:.95}
+.welcome-friends img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 6px #72885630)}
+.welcome-friends span:nth-child(2){width:190px;height:206px;margin-bottom:-8px}.welcome-friends{height:206px}
+@media(max-width:600px){.welcome-screen::before{background-size:48px auto,48px auto;height:130px}.welcome-friends{height:176px}.welcome-friends span:nth-child(2){width:158px;height:176px}}
+@media(max-height:650px) and (min-width:601px){.welcome-friends span:nth-child(2){height:140px;width:130px}}
+.brand-icon img{display:block;width:100%;height:100%;object-fit:contain}
+.stache-row{margin:0 0 12px;padding:10px 14px;border-radius:14px;background:#f4efdc}.stache-row label{display:flex;gap:10px;align-items:center;min-height:32px;font-size:14px;font-weight:700;cursor:pointer}.stache-row input{width:22px;height:22px;accent-color:#5d8a4a}
+.welcome-enter small{color:#4d6a3d;opacity:1}.welcome-enter{color:#2f4a2c}
